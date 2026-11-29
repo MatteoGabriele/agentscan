@@ -23,14 +23,6 @@ const hasActivityBreakdown = computed<boolean>(() => {
 const { classificationDetails } = useClassificationDetails(
   () => props.classification,
 )
-const { classificationIcon } = useClassificationIcons(
-  () => props.classification,
-)
-
-const { scoreStyle } = useScoreStyle(
-  () => props.classification,
-  () => ({ hasActivityReport: props.hasActivityReport }),
-)
 </script>
 
 <template>
@@ -54,18 +46,7 @@ const { scoreStyle } = useScoreStyle(
             </ul>
           </div>
 
-          <div class="flex flex-wrap gap-2 items-center">
-            <div class="flex gap-2 items-center" :class="scoreStyle.text">
-              <span
-                :class="classificationIcon"
-                class="text-base"
-                aria-hidden="true"
-              />
-              <h3 class="text-xl font-mono">
-                {{ classificationDetails.label }}
-              </h3>
-            </div>
-          </div>
+          <CommonClassificationHeading :classification :has-activity-report />
         </div>
         <p class="mt-1 text-ui-text">
           {{ classificationDetails.description }}

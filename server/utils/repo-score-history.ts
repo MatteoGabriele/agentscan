@@ -32,7 +32,7 @@ export const getRepoScoreHistory = defineCachedFunction(
   },
   {
     name: 'repo-score-history',
-    maxAge: 60 * 5,
+    maxAge: 60 * 60,
     getKey: () => currentScanWindow('day'),
   },
 )

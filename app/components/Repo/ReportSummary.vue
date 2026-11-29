@@ -14,7 +14,6 @@ const { classification, summary, score, scoreChange, ecosystemScore } =
   useRepoReportSummary(() => props.report)
 
 const { scoreStyle } = useScoreStyle(classification)
-const { classificationIcon } = useClassificationIcons(classification)
 
 // A label/value row on phones, a column of three from `sm` up.
 const STAT_CLASS =
@@ -34,14 +33,11 @@ const STAT_CLASS =
         <p class="text-xs text-ui-muted">
           Past {{ REPO_REPORT_PERIOD_DAYS }} days
         </p>
-        <div class="flex gap-2 items-center" :class="scoreStyle.text">
-          <span
-            :class="classificationIcon"
-            class="text-base"
-            aria-hidden="true"
-          />
-          <h2 class="text-xl font-mono">{{ summary.label }}</h2>
-        </div>
+        <CommonClassificationHeading
+          :classification
+          :label="summary.label"
+          level="h2"
+        />
         <p class="text-ui-text text-pretty">{{ summary.text }}</p>
         <p class="text-xs text-ui-muted text-pretty">
           This reflects the accounts opening pull requests, not the project or

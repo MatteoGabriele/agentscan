@@ -29,6 +29,11 @@ const isHomePage = computed<boolean>(() => route.name === 'index')
       </div>
     </div>
 
+    <LazyHomePreviews
+      v-if="isHomePage"
+      :hydrate-on-visible="{ rootMargin: '0px 0px -1px 0px' }"
+    />
+
     <LazyMainFooter hydrate-on-interaction />
   </div>
 
