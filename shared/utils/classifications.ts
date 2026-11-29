@@ -33,3 +33,9 @@ export const CLASSIFICATION_BG_CLASSES: Record<ActivityCategory, string> = {
   mixed: 'bg-ui-mixed',
   automation: 'bg-ui-automation',
 }
+
+export const CLASSIFICATION_STROKE_CLASSES: Record<ActivityCategory, string> = {
+  organic: 'stroke-ui-organic',
+  mixed: 'stroke-ui-mixed',
+  automation: 'stroke-ui-automation',
+}

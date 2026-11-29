@@ -11,6 +11,7 @@ const props = defineProps<{
   unit?: ActivityUnit
   classification?: ClassificationLabel
   trend?: number
+  hideTrend?: boolean
 }>()
 
 const displayValue = computed(() =>
@@ -37,13 +38,13 @@ const trendLabel = computed(() => formatTrend(props.trend))
   <div class="flex gap-2 items-center flex-1 justify-center">
     <span :class="`size-2 ${color} block rounded-full`"></span>
 
-    <p class="text-sm">
+    <div class="text-sm">
       {{ label }}
 
       <template v-if="displayValue !== undefined">
         <span class="text-ui-muted ml-1"> {{ displayValue }} </span>
 
-        <span v-if="classification" class="ml-1 text-ui-muted">
+        <span v-if="classification && !hideTrend" class="ml-1 text-ui-muted">
           <span
             :class="trendIcon"
             class="shrink-0 align-middle"
@@ -60,6 +61,6 @@ const trendLabel = computed(() => formatTrend(props.trend))
         height="h-[14px]"
         rounded="full"
       />
-    </p>
+    </div>
   </div>
 </template>

@@ -23,9 +23,18 @@ onNuxtReady(async () => {
   <div class="max-w-2xl mx-auto">
     <CommonSearchForm
       autofocus
-      :examples="['torvalds', 'nuxt/nuxt']"
+      :examples="[HOME_EXAMPLES.account.login]"
       class="mb-16"
-    />
+    >
+      <template #examples-after
+        >, or explore
+        <NuxtLink
+          to="#what-you-can-look-at"
+          class="underline underline-offset-2 hover:text-ui-text"
+          >more examples</NuxtLink
+        >
+      </template>
+    </CommonSearchForm>
   </div>
 
   <LazyVerifiedAutomationList hydrate-on-interaction />

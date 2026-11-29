@@ -151,6 +151,7 @@ function clear() {
             >{{ example }}</NuxtLink
           >
         </template>
+        <slot name="examples-after" />
       </template>
     </p>
   </form>
