@@ -16,6 +16,7 @@ import type {
 } from '~~/shared/types/activity.ts'
 import { EMPTY_HOUR_NOTE, SVG_ICON } from '~~/shared/utils/charts'
 import { NAMED_CATEGORIES } from '~~/shared/utils/classifications'
+import { formatTopTimezoneNote } from '~~/shared/utils/timezones'
 
 dayjs.extend(utc)
 
@@ -39,9 +40,12 @@ const isMobile = useIsMobile()
 
 const MOBILE_SLICE_HOURS = 13
 
-const scanTimes = computed(() =>
-  hourlyWindow.value?.scanTimes.slice(isMobile.value ? -MOBILE_SLICE_HOURS : 0),
-)
+const scanTimes = computed(() => {
+  return hourlyWindow.value?.scanTimes.slice(
+    isMobile.value ? -MOBILE_SLICE_HOURS : 0,
+  )
+})
+
 const countsByScanTime = computed(() => hourlyWindow.value?.countsByScanTime)
 
 const prCounts = computed(() =>
@@ -49,6 +53,15 @@ const prCounts = computed(() =>
     (scanTime) => countsByScanTime.value?.[scanTime]?.total.count ?? 0,
   ),
 )
+
+const timezoneNotes = computed(() => {
+  return (scanTimes.value ?? []).map((scanTime) => {
+    return formatTopTimezoneNote(
+      countsByScanTime.value?.[scanTime]?.topTimezone,
+      scanTime,
+    )
+  })
+})
 
 const emptyHourIndexes = computed(() => {
   if (isLoading.value) {
@@ -385,12 +398,23 @@ function handleChartMouseleave() {
                   </template>
                 </ChartEventsEvolutionTooltipTable>
 
-                <ChartEventsEvolutionTooltipNote
-                  v-if="emptyHourIndexes.has(timeLabel.absoluteIndex)"
-                  class="mt-2 text-xs text-ui-muted"
-                  icon="i-lucide:triangle-alert"
-                  :text="EMPTY_HOUR_NOTE"
-                />
+                <div
+                  v-if="
+                    timezoneNotes[timeLabel.absoluteIndex] ||
+                    emptyHourIndexes.has(timeLabel.absoluteIndex)
+                  "
+                  class="mt-2 flex flex-col gap-2 text-xs text-ui-muted"
+                >
+                  <ChartEventsEvolutionTimezoneNote
+                    :note="timezoneNotes[timeLabel.absoluteIndex]"
+                  />
+
+                  <ChartEventsEvolutionTooltipNote
+                    v-if="emptyHourIndexes.has(timeLabel.absoluteIndex)"
+                    icon="i-lucide:triangle-alert"
+                    :text="EMPTY_HOUR_NOTE"
+                  />
+                </div>
               </div>
             </template>
 
