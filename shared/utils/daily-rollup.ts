@@ -14,6 +14,7 @@ export type DailyScanEntry = {
   createdAt: string
   hours: number
   classifications: Record<ClassificationLabel, DailyClassificationCounts>
+  topTimezone?: string
 }
 
 export function getDailyActivityStats(

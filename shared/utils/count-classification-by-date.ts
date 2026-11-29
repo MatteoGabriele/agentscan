@@ -20,6 +20,7 @@ export type ClassificationStats = {
   organic: ClassificationMetric
   total: ClassificationMetric
   createdAt: string | null
+  topTimezone?: string | null
 }
 
 export type GetClassificationStatsByDateResults = Record<

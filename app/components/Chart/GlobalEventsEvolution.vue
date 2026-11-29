@@ -23,6 +23,7 @@ import {
   findHighShares,
   formatHighShare,
 } from '~~/shared/utils/high-share'
+import { formatTopTimezoneNote } from '~~/shared/utils/timezones'
 
 const { unit = 'percentage' } = defineProps<{ unit?: ActivityUnit }>()
 
@@ -55,6 +56,17 @@ const highShares = computed(() =>
     return stats ? findHighShares(stats, DAILY_SHARE_CEILINGS) : []
   }),
 )
+
+const timezoneNotes = computed(() => {
+  const entries = activity.value?.entries ?? []
+  const topTimezoneByDate = new Map(
+    entries.map((entry) => [entry.date, entry.topTimezone]),
+  )
+
+  return (dates.value ?? []).map((date) => {
+    return formatTopTimezoneNote(topTimezoneByDate.get(date))
+  })
+})
 
 const prCounts = computed(() =>
   (dates.value ?? []).map(
@@ -480,11 +492,16 @@ function placeLandmark({
 
                 <div
                   v-if="
+                    timezoneNotes[timeLabel.absoluteIndex] ||
                     highShares[timeLabel.absoluteIndex]?.length ||
                     visibleLandmarksByIndex.has(timeLabel.absoluteIndex)
                   "
                   class="mt-2 flex flex-col gap-2 text-xs text-ui-muted"
                 >
+                  <ChartEventsEvolutionTimezoneNote
+                    :note="timezoneNotes[timeLabel.absoluteIndex]"
+                  />
+
                   <ChartEventsEvolutionTooltipNote
                     v-for="highShare in highShares[timeLabel.absoluteIndex] ??
                     []"
