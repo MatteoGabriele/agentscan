@@ -3,10 +3,14 @@ import { DEFAULT_HISTORY_MONTHS } from '~~/shared/utils/activity-history-window'
 import { NAMED_CATEGORIES } from '~~/shared/utils/classifications'
 import { getDailyActivityStats } from '~~/shared/utils/daily-rollup'
 
-const { data: activity } = useActivity({ lazy: true, server: false })
+const { data: activity, status } = useActivity({ lazy: true, server: false })
 
 const entries = computed(() => activity.value?.entries ?? [])
 const stats = computed(() => getDailyActivityStats(entries.value))
+
+const isLoading = computed<boolean>(() => {
+  return status.value === 'idle' || status.value === 'pending'
+})
 </script>
 
 <template>
@@ -22,24 +26,26 @@ const stats = computed(() => getDailyActivityStats(entries.value))
       {{ DEFAULT_HISTORY_MONTHS }} months
     </p>
 
-    <div class="h-16 my-3">
-      <ChartClassificationSparkline
-        v-if="entries.length"
-        :entries
-        class="h-full"
-      />
-      <Skeleton v-else height="h-full" aria-hidden="true" />
-    </div>
+    <template v-if="isLoading || stats">
+      <div class="h-16 my-3">
+        <ChartClassificationSparkline v-if="stats" :entries class="h-full" />
+        <Skeleton v-else height="h-full" aria-hidden="true" />
+      </div>
 
-    <ul class="flex flex-wrap gap-x-4 gap-y-1">
-      <li v-for="{ name, category } in NAMED_CATEGORIES" :key="category">
-        <ActivityTrend
-          :classification="category"
-          :label="name"
-          :percentage="stats?.[category].percentage"
-          hide-trend
-        />
-      </li>
-    </ul>
+      <ul class="flex flex-wrap gap-x-4 gap-y-1">
+        <li v-for="{ name, category } in NAMED_CATEGORIES" :key="category">
+          <ActivityTrend
+            :classification="category"
+            :label="name"
+            :percentage="stats?.[category].percentage"
+            hide-trend
+          />
+        </li>
+      </ul>
+    </template>
+
+    <p v-else class="mt-3 text-sm text-ui-muted text-pretty">
+      Activity data is not available right now.
+    </p>
   </HomePreviewTile>
 </template>
