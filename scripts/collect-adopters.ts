@@ -2,7 +2,7 @@
 /**
  * Collects the repositories using AgentScan into data/adopters.json, and the
  * people building it into data/contributors.json.
- * Run with `pnpm collect:adopters` and commit both files.
+ * Run with `pnpm adopters` and commit both files.
  *
  * Credentials from .env:
  *   NUXT_GITHUB_TOKEN            code search across public repos

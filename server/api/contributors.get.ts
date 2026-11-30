@@ -1,6 +1,6 @@
 import type { ContributorsResponse } from '~~/shared/types/contributor'
 
-// Served from data/contributors.json, updated with `pnpm collect:adopters`.
+// Served from data/contributors.json, updated with `pnpm adopters`.
 export default defineEventHandler(async (): Promise<ContributorsResponse> => {
   try {
     const contributors =
