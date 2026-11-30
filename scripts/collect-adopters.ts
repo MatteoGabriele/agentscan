@@ -2,7 +2,7 @@
 /**
  * Collects the repositories using AgentScan into data/adopters.json, and the
  * people building it into data/contributors.json.
- * Run with `pnpm collect:adopters` and commit both files.
+ * Run with `pnpm adopters` and commit both files.
  *
  * Credentials from .env:
  *   NUXT_GITHUB_TOKEN            code search across public repos
@@ -146,7 +146,9 @@ export async function collectAppRepositories(
     try {
       installed = await octokit.paginate(
         octokit.rest.apps.listReposAccessibleToInstallation,
-        { per_page: REPOSITORY_PAGE_SIZE },
+        {
+          per_page: REPOSITORY_PAGE_SIZE,
+        },
       )
     } catch (err) {
       throw new Error(

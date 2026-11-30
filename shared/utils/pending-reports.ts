@@ -1,4 +1,5 @@
 import { parseIssue } from '@github/issue-parser'
+import { readString } from './read-string'
 
 export type PendingReport = {
   username: string
@@ -22,7 +23,7 @@ export function readReportedUsername(
     return undefined
   }
 
-  const value = parseIssue(body)['GitHub Username']?.toString().trim()
+  const value = readString(parseIssue(body)['GitHub Username'])?.trim()
   const match = value?.match(USERNAME_RE)
 
   return match?.[1]?.toLowerCase()

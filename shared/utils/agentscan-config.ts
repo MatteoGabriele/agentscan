@@ -22,10 +22,16 @@ export type AuthorAssociation =
 // Includes community-flagged: not an analysis result, but it has its own
 // title, comment and label.
 export type Classification =
-  'organic' | 'mixed' | 'automation' | 'community-flagged' | 'insufficient-data'
+  | 'organic'
+  | 'mixed'
+  | 'automation'
+  | 'community-flagged'
+  | 'insufficient-data'
 
 export type LabelledClassification =
-  'mixed' | 'automation' | 'community-flagged'
+  | 'mixed'
+  | 'automation'
+  | 'community-flagged'
 
 export type ConfigSettings = {
   mode: ScanMode

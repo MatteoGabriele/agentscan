@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest'
+import { describe, it, expect } from 'vite-plus/test'
 import { classify, isGone, type Check } from '../prune-automations'
 import type { AutomationEntry } from '../parse-automation-issue'
 

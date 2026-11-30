@@ -8,7 +8,6 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
   modules: [
-    '@nuxt/eslint',
     '@unocss/nuxt',
     '@nuxtjs/color-mode',
     '@nuxt/fonts',
@@ -133,14 +132,14 @@ export default defineNuxtConfig({
       },
     },
 
-    // Served from data/contributors.json, updated with `pnpm collect:adopters`.
+    // Served from data/contributors.json, updated with `pnpm adopters`.
     '/api/contributors': {
       cache: {
         maxAge: 60 * 60,
       },
     },
 
-    // Served from data/adopters.json, updated with `pnpm collect:adopters`.
+    // Served from data/adopters.json, updated with `pnpm adopters`.
     '/api/adopters': {
       cache: {
         maxAge: 60 * 60,

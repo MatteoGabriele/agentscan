@@ -1,6 +1,7 @@
 import { isGitHubAppAccount } from '@unveil/identity/providers/github'
 import { analyze } from '@unveil/vk'
 import { parseRepoSlug } from '~~/shared/utils/parse-repo-slug'
+import { readString } from '~~/shared/utils/read-string'
 import { MAX_PR_COUNT } from '~~/shared/scan'
 import type { PullRequestState } from '~~/shared/types/scan'
 import { getPullRequestState } from '~~/shared/utils/scan-pull-requests'
@@ -32,7 +33,7 @@ type PullRequestEntry = {
 export default defineEventHandler(async (event) => {
   const config = useRuntimeConfig()
   const query = getQuery(event)
-  const repoInput = String(query.repo ?? '')
+  const repoInput = readString(query.repo) ?? ''
 
   if (!repoInput) {
     throw createError({ statusCode: 400, message: 'Missing repo parameter' })

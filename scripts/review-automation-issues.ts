@@ -157,7 +157,12 @@ export async function tally(
 ): Promise<Tally> {
   const reactions = await octokit.paginate(
     octokit.rest.reactions.listForIssue,
-    { owner: OWNER, repo: REPO, issue_number: issue, per_page: 100 },
+    {
+      owner: OWNER,
+      repo: REPO,
+      issue_number: issue,
+      per_page: 100,
+    },
   )
 
   const allowed = new Set(reviewers)

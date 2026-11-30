@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest'
+import { describe, it, expect } from 'vite-plus/test'
 import { decide, readConfig, type Tally } from '../review-automation-issues'
 
 const config = {

@@ -1,4 +1,4 @@
-import { defineConfig } from 'vitest/config'
+import { defineConfig } from 'vite-plus'
 import { resolve } from 'path'
 
 const rootSrc = resolve(import.meta.dirname)

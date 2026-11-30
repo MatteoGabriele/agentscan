@@ -7,7 +7,10 @@ import {
 } from 'vue'
 
 type CssVariableSource =
-  HTMLElement | null | undefined | Ref<HTMLElement | null | undefined>
+  | HTMLElement
+  | null
+  | undefined
+  | Ref<HTMLElement | null | undefined>
 
 type UseCssVariableOptions = {
   element?: CssVariableSource

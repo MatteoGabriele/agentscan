@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it } from 'vite-plus/test'
 import { findPendingReport, toPendingReports } from './pending-reports'
 
 function issue(number: number, username: string, overrides = {}) {

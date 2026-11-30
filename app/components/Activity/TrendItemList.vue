@@ -16,7 +16,9 @@ const isHourly = computed(() => view === 'hourly')
 
 const { data: activity } = await useActivity()
 const { data: hourlyWindow, execute: loadHourlyWindow } =
-  useActivityHourlyWindow({ immediate: false })
+  useActivityHourlyWindow({
+    immediate: false,
+  })
 
 watch(
   isHourly,

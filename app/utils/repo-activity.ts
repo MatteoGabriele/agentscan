@@ -81,7 +81,8 @@ export function getEventTypeLabel(type: ActivityEventType): EventLabel {
  */
 function isPullRequestComment(event: RepoEvent): boolean {
   const payload = event.source?.payload as
-    { issue?: { pull_request?: unknown } } | undefined
+    | { issue?: { pull_request?: unknown } }
+    | undefined
   return event.type === 'issue-comment' && !!payload?.issue?.pull_request
 }
 
@@ -224,7 +225,8 @@ const PULL_REQUEST_ACTION_LABELS: Record<PullRequestAction, EventLabel> = {
  */
 function getPullRequestAction(event: RepoEvent): PullRequestAction | undefined {
   const payload = event.source?.payload as
-    { action?: string; pull_request?: { merged?: boolean | null } } | undefined
+    | { action?: string; pull_request?: { merged?: boolean | null } }
+    | undefined
   const action = payload?.action
   if (action === 'merged') {
     return 'merged'

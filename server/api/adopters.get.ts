@@ -1,6 +1,6 @@
 import type { AdopterRepository } from '~~/shared/types/adopter-repository'
 
-// Served from data/adopters.json, updated with `pnpm collect:adopters`.
+// Served from data/adopters.json, updated with `pnpm adopters`.
 export default defineEventHandler(async (): Promise<AdopterRepository[]> => {
   try {
     const adopters =

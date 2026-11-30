@@ -25,7 +25,7 @@ export default defineEventHandler(async (event) => {
 
   const query = getQuery(event)
   const parsedQuery = v.safeParse(QuerySchema, {
-    show_events: query.show_events ? String(query.show_events) : 'false',
+    show_events: query.show_events || 'false',
   })
 
   if (!parsedQuery.success) {
