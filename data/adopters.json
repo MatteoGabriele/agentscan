@@ -2,105 +2,112 @@
   {
     "name": "nodejs/node",
     "url": "https://github.com/nodejs/node",
-    "stars": 123775,
+    "stars": 124065,
     "avatar": "https://avatars.githubusercontent.com/u/9950313?s=50&v=4",
     "platform": "action"
   },
   {
     "name": "storybookjs/storybook",
     "url": "https://github.com/storybookjs/storybook",
-    "stars": 91632,
+    "stars": 91796,
     "avatar": "https://avatars.githubusercontent.com/u/22632046?s=50&v=4",
     "platform": "action"
   },
   {
     "name": "vitejs/vite",
     "url": "https://github.com/vitejs/vite",
-    "stars": 83983,
+    "stars": 84230,
     "avatar": "https://avatars.githubusercontent.com/u/65625612?s=50&v=4",
     "platform": "action"
   },
   {
     "name": "nuxt/nuxt",
     "url": "https://github.com/nuxt/nuxt",
-    "stars": 61076,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
+    "stars": 61147,
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "prettier/prettier",
     "url": "https://github.com/prettier/prettier",
-    "stars": 52418,
+    "stars": 52481,
     "avatar": "https://avatars.githubusercontent.com/u/25822731?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "moeru-ai/airi",
     "url": "https://github.com/moeru-ai/airi",
-    "stars": 51547,
+    "stars": 51917,
     "avatar": "https://avatars.githubusercontent.com/u/165476306?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "DIYgod/RSSHub",
     "url": "https://github.com/DIYgod/RSSHub",
-    "stars": 47104,
+    "stars": 47468,
     "avatar": "https://avatars.githubusercontent.com/u/8266075?s=50&u=9de49c9b3eaf4db02e685458cb64b64c172034bf&v=4",
     "platform": "action"
   },
   {
     "name": "babel/babel",
     "url": "https://github.com/babel/babel",
-    "stars": 44067,
+    "stars": 44076,
     "avatar": "https://avatars.githubusercontent.com/u/9637642?s=50&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "element-plus/element-plus",
+    "url": "https://github.com/element-plus/element-plus",
+    "stars": 27882,
+    "avatar": "https://avatars.githubusercontent.com/u/68583457?s=50&v=4",
     "platform": "action"
   },
   {
     "name": "biomejs/biome",
     "url": "https://github.com/biomejs/biome",
-    "stars": 26132,
+    "stars": 26274,
     "avatar": "https://avatars.githubusercontent.com/u/140182603?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "matplotlib/matplotlib",
     "url": "https://github.com/matplotlib/matplotlib",
-    "stars": 23497,
+    "stars": 23559,
     "avatar": "https://avatars.githubusercontent.com/u/215947?s=50&v=4",
     "platform": "action"
   },
   {
     "name": "mochajs/mocha",
     "url": "https://github.com/mochajs/mocha",
-    "stars": 22910,
+    "stars": 22908,
     "avatar": "https://avatars.githubusercontent.com/u/8770005?s=50&v=4",
     "platform": "action"
   },
   {
     "name": "vueuse/vueuse",
     "url": "https://github.com/vueuse/vueuse",
-    "stars": 22397,
+    "stars": 22407,
     "avatar": "https://avatars.githubusercontent.com/u/77578415?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "vitest-dev/vitest",
     "url": "https://github.com/vitest-dev/vitest",
-    "stars": 17395,
+    "stars": 17565,
     "avatar": "https://avatars.githubusercontent.com/u/95747107?s=50&v=4",
     "platform": "action"
   },
   {
     "name": "aio-libs/aiohttp",
     "url": "https://github.com/aio-libs/aiohttp",
-    "stars": 16609,
+    "stars": 16625,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "typescript-eslint/typescript-eslint",
     "url": "https://github.com/typescript-eslint/typescript-eslint",
-    "stars": 16470,
+    "stars": 16479,
     "avatar": "https://avatars.githubusercontent.com/u/46634674?s=50&v=4",
     "platform": "action"
   },
@@ -112,23 +119,16 @@
     "platform": "action"
   },
   {
-    "name": "rerun-io/rerun",
-    "url": "https://github.com/rerun-io/rerun",
-    "stars": 11833,
-    "avatar": "https://avatars.githubusercontent.com/u/99407368?s=50&v=4",
-    "platform": "action"
-  },
-  {
     "name": "sqlfluff/sqlfluff",
     "url": "https://github.com/sqlfluff/sqlfluff",
-    "stars": 10030,
+    "stars": 10039,
     "avatar": "https://avatars.githubusercontent.com/u/71874918?s=50&v=4",
     "platform": "action"
   },
   {
     "name": "usekaneo/kaneo",
     "url": "https://github.com/usekaneo/kaneo",
-    "stars": 9833,
+    "stars": 9939,
     "avatar": "https://avatars.githubusercontent.com/u/192649426?s=50&v=4",
     "platform": "action"
   },
@@ -142,149 +142,156 @@
   {
     "name": "dubzzz/fast-check",
     "url": "https://github.com/dubzzz/fast-check",
-    "stars": 5285,
+    "stars": 5341,
     "avatar": "https://avatars.githubusercontent.com/u/5300235?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "ros-navigation/navigation2",
     "url": "https://github.com/ros-navigation/navigation2",
-    "stars": 5078,
+    "stars": 5128,
     "avatar": "https://avatars.githubusercontent.com/u/150733807?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "MichaelGrupp/evo",
     "url": "https://github.com/MichaelGrupp/evo",
-    "stars": 4368,
+    "stars": 4375,
     "avatar": "https://avatars.githubusercontent.com/u/8985495?s=50&u=5771d7a2fadc7fc6a0c85040a18f6a8ecd59db3c&v=4",
     "platform": "action"
   },
   {
     "name": "danielroe/magic-regexp",
     "url": "https://github.com/danielroe/magic-regexp",
-    "stars": 4337,
+    "stars": 4333,
     "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "openstreetmap/iD",
     "url": "https://github.com/openstreetmap/iD",
-    "stars": 3929,
+    "stars": 3936,
     "avatar": "https://avatars.githubusercontent.com/u/261431?s=50&v=4",
     "platform": "action"
   },
   {
     "name": "npmx-dev/npmx.dev",
     "url": "https://github.com/npmx-dev/npmx.dev",
-    "stars": 3676,
+    "stars": 3685,
     "avatar": "https://avatars.githubusercontent.com/u/257109910?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "vueuse/vue-demi",
     "url": "https://github.com/vueuse/vue-demi",
-    "stars": 3124,
+    "stars": 3123,
     "avatar": "https://avatars.githubusercontent.com/u/77578415?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "vueuse/motion",
     "url": "https://github.com/vueuse/motion",
-    "stars": 2766,
+    "stars": 2767,
     "avatar": "https://avatars.githubusercontent.com/u/77578415?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "graphieros/vue-data-ui",
     "url": "https://github.com/graphieros/vue-data-ui",
-    "stars": 2460,
+    "stars": 2459,
     "avatar": "https://avatars.githubusercontent.com/u/55991794?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "nuxt/movies",
     "url": "https://github.com/nuxt/movies",
-    "stars": 2225,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
+    "stars": 2224,
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "nuxt-modules/i18n",
     "url": "https://github.com/nuxt-modules/i18n",
-    "stars": 2092,
+    "stars": 2095,
     "avatar": "https://avatars.githubusercontent.com/u/111748132?s=50&v=4",
     "platform": "action"
   },
   {
-    "name": "danielroe/fontaine",
-    "url": "https://github.com/danielroe/fontaine",
-    "stars": 2004,
-    "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
-    "platform": "app"
-  },
-  {
     "name": "cherrypy/cherrypy",
     "url": "https://github.com/cherrypy/cherrypy",
-    "stars": 1950,
+    "stars": 1949,
     "avatar": "https://avatars.githubusercontent.com/u/6617466?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "aio-libs/aiomysql",
     "url": "https://github.com/aio-libs/aiomysql",
-    "stars": 1900,
+    "stars": 1899,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "prettytable/prettytable",
     "url": "https://github.com/prettytable/prettytable",
-    "stars": 1803,
+    "stars": 1805,
     "avatar": "https://avatars.githubusercontent.com/u/186069930?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "nuxt/image",
     "url": "https://github.com/nuxt/image",
-    "stars": 1551,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
+    "stars": 1550,
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "aio-libs/yarl",
     "url": "https://github.com/aio-libs/yarl",
-    "stars": 1506,
+    "stars": 1507,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "aio-libs/aiocache",
     "url": "https://github.com/aio-libs/aiocache",
-    "stars": 1437,
+    "stars": 1436,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "nuxt/hackernews",
+    "url": "https://github.com/nuxt/hackernews",
+    "stars": 1436,
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "aio-libs/aiopg",
     "url": "https://github.com/aio-libs/aiopg",
-    "stars": 1435,
+    "stars": 1434,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "aio-libs/aiobotocore",
     "url": "https://github.com/aio-libs/aiobotocore",
-    "stars": 1433,
+    "stars": 1432,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "aio-libs/aiokafka",
     "url": "https://github.com/aio-libs/aiokafka",
-    "stars": 1409,
+    "stars": 1407,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
+  },
+  {
+    "name": "JoshuaKGoldberg/create-typescript-app",
+    "url": "https://github.com/JoshuaKGoldberg/create-typescript-app",
+    "stars": 1388,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
   },
   {
     "name": "node-modules/utility",
@@ -297,48 +304,48 @@
     "name": "nuxt-modules/color-mode",
     "url": "https://github.com/nuxt-modules/color-mode",
     "stars": 1229,
-    "avatar": "https://avatars.githubusercontent.com/u/111748132?s=50&v=4",
-    "platform": "action"
-  },
-  {
-    "name": "pypa/gh-action-pypi-publish",
-    "url": "https://github.com/pypa/gh-action-pypi-publish",
-    "stars": 1191,
-    "avatar": "https://avatars.githubusercontent.com/u/647025?v=4&s=50",
+    "avatar": "https://avatars.githubusercontent.com/u/111748132?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "PyCalendar/icalendar",
     "url": "https://github.com/PyCalendar/icalendar",
-    "stars": 1190,
+    "stars": 1196,
     "avatar": "https://avatars.githubusercontent.com/u/267741567?s=50&v=4",
     "platform": "action"
   },
   {
+    "name": "pypa/gh-action-pypi-publish",
+    "url": "https://github.com/pypa/gh-action-pypi-publish",
+    "stars": 1192,
+    "avatar": "https://avatars.githubusercontent.com/u/647025?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "ansible/ansible-runner",
     "url": "https://github.com/ansible/ansible-runner",
-    "stars": 1088,
+    "stars": 1087,
     "avatar": "https://avatars.githubusercontent.com/u/1507452?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "SnapXL/SnapX",
     "url": "https://github.com/SnapXL/SnapX",
-    "stars": 1073,
+    "stars": 1078,
     "avatar": "https://avatars.githubusercontent.com/u/225452456?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "nuxt/modules",
     "url": "https://github.com/nuxt/modules",
-    "stars": 1055,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
+    "stars": 1054,
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "aio-libs/janus",
     "url": "https://github.com/aio-libs/janus",
-    "stars": 971,
+    "stars": 972,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
   },
@@ -352,7 +359,7 @@
   {
     "name": "vueuse/head",
     "url": "https://github.com/vueuse/head",
-    "stars": 948,
+    "stars": 947,
     "avatar": "https://avatars.githubusercontent.com/u/77578415?v=4&s=50",
     "platform": "app"
   },
@@ -366,28 +373,28 @@
   {
     "name": "aio-libs/aiojobs",
     "url": "https://github.com/aio-libs/aiojobs",
-    "stars": 928,
+    "stars": 930,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "apisyouwonthate/openapi.tools",
     "url": "https://github.com/apisyouwonthate/openapi.tools",
-    "stars": 856,
+    "stars": 861,
     "avatar": "https://avatars.githubusercontent.com/u/35378327?s=50&v=4",
     "platform": "action"
   },
   {
     "name": "aio-libs/aiomonitor",
     "url": "https://github.com/aio-libs/aiomonitor",
-    "stars": 778,
+    "stars": 777,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "python-humanize/humanize",
     "url": "https://github.com/python-humanize/humanize",
-    "stars": 769,
+    "stars": 773,
     "avatar": "https://avatars.githubusercontent.com/u/62149795?v=4&s=50",
     "platform": "app"
   },
@@ -415,15 +422,8 @@
   {
     "name": "MatteoGabriele/vue-progressive-image",
     "url": "https://github.com/MatteoGabriele/vue-progressive-image",
-    "stars": 718,
+    "stars": 719,
     "avatar": "https://avatars.githubusercontent.com/u/5337152?v=4&s=50",
-    "platform": "app"
-  },
-  {
-    "name": "danielroe/beasties",
-    "url": "https://github.com/danielroe/beasties",
-    "stars": 714,
-    "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
     "platform": "app"
   },
   {
@@ -436,22 +436,29 @@
   {
     "name": "nuxt/fonts",
     "url": "https://github.com/nuxt/fonts",
-    "stars": 612,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
+    "stars": 615,
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "node-modules/agentkeepalive",
     "url": "https://github.com/node-modules/agentkeepalive",
-    "stars": 602,
+    "stars": 603,
     "avatar": "https://avatars.githubusercontent.com/u/7125868?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "aio-libs/aiodns",
     "url": "https://github.com/aio-libs/aiodns",
-    "stars": 595,
+    "stars": 594,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "nuxt/starter",
+    "url": "https://github.com/nuxt/starter",
+    "stars": 584,
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
     "platform": "app"
   },
   {
@@ -464,35 +471,35 @@
   {
     "name": "SuperchupuDev/tinyglobby",
     "url": "https://github.com/SuperchupuDev/tinyglobby",
-    "stars": 548,
+    "stars": 551,
     "avatar": "https://avatars.githubusercontent.com/u/53496941?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "aio-libs/aiodocker",
     "url": "https://github.com/aio-libs/aiodocker",
-    "stars": 539,
+    "stars": 538,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "node-modules/emoji",
     "url": "https://github.com/node-modules/emoji",
-    "stars": 505,
+    "stars": 504,
     "avatar": "https://avatars.githubusercontent.com/u/7125868?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "aio-libs/multidict",
     "url": "https://github.com/aio-libs/multidict",
-    "stars": 497,
+    "stars": 499,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "oddbird/css-anchor-positioning",
     "url": "https://github.com/oddbird/css-anchor-positioning",
-    "stars": 493,
+    "stars": 491,
     "avatar": "https://avatars.githubusercontent.com/u/780830?s=50&v=4",
     "platform": "action"
   },
@@ -506,16 +513,9 @@
   {
     "name": "danielroe/page-speed.dev",
     "url": "https://github.com/danielroe/page-speed.dev",
-    "stars": 471,
+    "stars": 472,
     "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
     "platform": "app"
-  },
-  {
-    "name": "nuxt/nuxt.com",
-    "url": "https://github.com/nuxt/nuxt.com",
-    "stars": 461,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
   },
   {
     "name": "node-modules/compressing",
@@ -528,8 +528,8 @@
     "name": "nuxt-modules/ionic",
     "url": "https://github.com/nuxt-modules/ionic",
     "stars": 456,
-    "avatar": "https://avatars.githubusercontent.com/u/111748132?s=50&v=4",
-    "platform": "action"
+    "avatar": "https://avatars.githubusercontent.com/u/111748132?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "danielroe/nuxt-workers",
@@ -541,16 +541,16 @@
   {
     "name": "nuxt/test-utils",
     "url": "https://github.com/nuxt/test-utils",
-    "stars": 445,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
+    "stars": 444,
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "nuxt-modules/fontaine",
     "url": "https://github.com/nuxt-modules/fontaine",
-    "stars": 440,
-    "avatar": "https://avatars.githubusercontent.com/u/111748132?s=50&v=4",
-    "platform": "action"
+    "stars": 441,
+    "avatar": "https://avatars.githubusercontent.com/u/111748132?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "aio-libs/aiozmq",
@@ -562,14 +562,21 @@
   {
     "name": "vueuse/vue-chemistry",
     "url": "https://github.com/vueuse/vue-chemistry",
-    "stars": 413,
+    "stars": 412,
     "avatar": "https://avatars.githubusercontent.com/u/77578415?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "sveltejs/eslint-plugin-svelte",
+    "url": "https://github.com/sveltejs/eslint-plugin-svelte",
+    "stars": 410,
+    "avatar": "https://avatars.githubusercontent.com/u/23617963?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "vueuse/skills",
     "url": "https://github.com/vueuse/skills",
-    "stars": 409,
+    "stars": 410,
     "avatar": "https://avatars.githubusercontent.com/u/77578415?v=4&s=50",
     "platform": "app"
   },
@@ -577,20 +584,20 @@
     "name": "nuxt/cli",
     "url": "https://github.com/nuxt/cli",
     "stars": 403,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "vueuse/gesture",
     "url": "https://github.com/vueuse/gesture",
-    "stars": 402,
+    "stars": 401,
     "avatar": "https://avatars.githubusercontent.com/u/77578415?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "Angular-RU/angular-ru-interview-questions",
     "url": "https://github.com/Angular-RU/angular-ru-interview-questions",
-    "stars": 397,
+    "stars": 395,
     "avatar": "https://avatars.githubusercontent.com/u/33398667?s=50&v=4",
     "platform": "action"
   },
@@ -604,7 +611,7 @@
   {
     "name": "node-modules/detect-port",
     "url": "https://github.com/node-modules/detect-port",
-    "stars": 395,
+    "stars": 394,
     "avatar": "https://avatars.githubusercontent.com/u/7125868?v=4&s=50",
     "platform": "app"
   },
@@ -616,6 +623,13 @@
     "platform": "app"
   },
   {
+    "name": "ros-navigation/navigation2_tutorials",
+    "url": "https://github.com/ros-navigation/navigation2_tutorials",
+    "stars": 377,
+    "avatar": "https://avatars.githubusercontent.com/u/150733807?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "aio-libs/aiosmtpd",
     "url": "https://github.com/aio-libs/aiosmtpd",
     "stars": 375,
@@ -623,16 +637,9 @@
     "platform": "app"
   },
   {
-    "name": "ros-navigation/navigation2_tutorials",
-    "url": "https://github.com/ros-navigation/navigation2_tutorials",
-    "stars": 375,
-    "avatar": "https://avatars.githubusercontent.com/u/150733807?v=4&s=50",
-    "platform": "app"
-  },
-  {
     "name": "danielroe/nuxt-vitest",
     "url": "https://github.com/danielroe/nuxt-vitest",
-    "stars": 363,
+    "stars": 362,
     "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
     "platform": "app"
   },
@@ -646,14 +653,14 @@
   {
     "name": "nuxt-modules/partytown",
     "url": "https://github.com/nuxt-modules/partytown",
-    "stars": 355,
-    "avatar": "https://avatars.githubusercontent.com/u/111748132?s=50&v=4",
-    "platform": "action"
+    "stars": 353,
+    "avatar": "https://avatars.githubusercontent.com/u/111748132?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "danielroe/typed-vuex",
     "url": "https://github.com/danielroe/typed-vuex",
-    "stars": 352,
+    "stars": 351,
     "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
     "platform": "app"
   },
@@ -667,14 +674,14 @@
   {
     "name": "open-navigation/opennav_coverage",
     "url": "https://github.com/open-navigation/opennav_coverage",
-    "stars": 321,
+    "stars": 323,
     "avatar": "https://avatars.githubusercontent.com/u/62168404?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "aio-libs/create-aio-app",
     "url": "https://github.com/aio-libs/create-aio-app",
-    "stars": 311,
+    "stars": 310,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
   },
@@ -686,25 +693,18 @@
     "platform": "app"
   },
   {
-    "name": "danielroe/unifont",
-    "url": "https://github.com/danielroe/unifont",
-    "stars": 305,
-    "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
-    "platform": "app"
-  },
-  {
     "name": "nuxt/nuxt.new",
     "url": "https://github.com/nuxt/nuxt.new",
     "stars": 297,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "nuxt-modules/turnstile",
     "url": "https://github.com/nuxt-modules/turnstile",
     "stars": 296,
-    "avatar": "https://avatars.githubusercontent.com/u/111748132?s=50&v=4",
-    "platform": "action"
+    "avatar": "https://avatars.githubusercontent.com/u/111748132?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "danielroe/roe.dev",
@@ -717,21 +717,28 @@
     "name": "nuxt/bridge",
     "url": "https://github.com/nuxt/bridge",
     "stars": 285,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "nuxt/telemetry",
     "url": "https://github.com/nuxt/telemetry",
-    "stars": 278,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
+    "stars": 279,
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "nuxt/module-builder",
     "url": "https://github.com/nuxt/module-builder",
     "stars": 277,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "OpenLightingProject/open-fixture-library",
+    "url": "https://github.com/OpenLightingProject/open-fixture-library",
+    "stars": 275,
+    "avatar": "https://avatars.githubusercontent.com/u/6199314?s=50&v=4",
     "platform": "action"
   },
   {
@@ -749,13 +756,6 @@
     "platform": "app"
   },
   {
-    "name": "OpenLightingProject/open-fixture-library",
-    "url": "https://github.com/OpenLightingProject/open-fixture-library",
-    "stars": 272,
-    "avatar": "https://avatars.githubusercontent.com/u/6199314?s=50&v=4",
-    "platform": "action"
-  },
-  {
     "name": "aio-libs/aiohttp-devtools",
     "url": "https://github.com/aio-libs/aiohttp-devtools",
     "stars": 267,
@@ -766,7 +766,14 @@
     "name": "nuxt-modules/sanity",
     "url": "https://github.com/nuxt-modules/sanity",
     "stars": 265,
-    "avatar": "https://avatars.githubusercontent.com/u/111748132?s=50&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/111748132?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "michaelfaith/eslint-plugin-package-json",
+    "url": "https://github.com/michaelfaith/eslint-plugin-package-json",
+    "stars": 264,
+    "avatar": "https://avatars.githubusercontent.com/u/8071845?s=50&u=3e6a2b508990768695702bb6864e16a2417269e8&v=4",
     "platform": "action"
   },
   {
@@ -815,20 +822,20 @@
     "name": "nuxt/examples",
     "url": "https://github.com/nuxt/examples",
     "stars": 236,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "nuxt/a11y",
     "url": "https://github.com/nuxt/a11y",
     "stars": 234,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "vueuse/vueuse-vite-starter",
     "url": "https://github.com/vueuse/vueuse-vite-starter",
-    "stars": 233,
+    "stars": 231,
     "avatar": "https://avatars.githubusercontent.com/u/77578415?v=4&s=50",
     "platform": "app"
   },
@@ -863,7 +870,7 @@
   {
     "name": "aio-libs/aioftp",
     "url": "https://github.com/aio-libs/aioftp",
-    "stars": 213,
+    "stars": 214,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
   },
@@ -885,14 +892,7 @@
     "name": "nuxt-modules/html-validator",
     "url": "https://github.com/nuxt-modules/html-validator",
     "stars": 205,
-    "avatar": "https://avatars.githubusercontent.com/u/111748132?s=50&v=4",
-    "platform": "action"
-  },
-  {
-    "name": "danielroe/forges",
-    "url": "https://github.com/danielroe/forges",
-    "stars": 202,
-    "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
+    "avatar": "https://avatars.githubusercontent.com/u/111748132?v=4&s=50",
     "platform": "app"
   },
   {
@@ -917,13 +917,6 @@
     "platform": "app"
   },
   {
-    "name": "ros-navigation/docs.nav2.org",
-    "url": "https://github.com/ros-navigation/docs.nav2.org",
-    "stars": 193,
-    "avatar": "https://avatars.githubusercontent.com/u/150733807?v=4&s=50",
-    "platform": "app"
-  },
-  {
     "name": "aio-libs/aiozipkin",
     "url": "https://github.com/aio-libs/aiozipkin",
     "stars": 192,
@@ -931,11 +924,25 @@
     "platform": "app"
   },
   {
+    "name": "ros-navigation/docs.nav2.org",
+    "url": "https://github.com/ros-navigation/docs.nav2.org",
+    "stars": 192,
+    "avatar": "https://avatars.githubusercontent.com/u/150733807?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "danielroe/uppt",
+    "url": "https://github.com/danielroe/uppt",
+    "stars": 190,
+    "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "nuxt-modules/critters",
     "url": "https://github.com/nuxt-modules/critters",
     "stars": 190,
-    "avatar": "https://avatars.githubusercontent.com/u/111748132?s=50&v=4",
-    "platform": "action"
+    "avatar": "https://avatars.githubusercontent.com/u/111748132?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "node-modules/common-bin",
@@ -955,14 +962,7 @@
     "name": "nuxt/nuxters",
     "url": "https://github.com/nuxt/nuxters",
     "stars": 188,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
-  },
-  {
-    "name": "danielroe/uppt",
-    "url": "https://github.com/danielroe/uppt",
-    "stars": 186,
-    "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
     "platform": "app"
   },
   {
@@ -996,7 +996,7 @@
   {
     "name": "re-actors/alls-green",
     "url": "https://github.com/re-actors/alls-green",
-    "stars": 180,
+    "stars": 181,
     "avatar": "https://avatars.githubusercontent.com/u/46427759?v=4&s=50",
     "platform": "app"
   },
@@ -1010,7 +1010,7 @@
   {
     "name": "aio-libs/aiorwlock",
     "url": "https://github.com/aio-libs/aiorwlock",
-    "stars": 176,
+    "stars": 177,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
   },
@@ -1024,14 +1024,14 @@
   {
     "name": "aio-libs/aiosignal",
     "url": "https://github.com/aio-libs/aiosignal",
-    "stars": 172,
+    "stars": 173,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
   },
   {
     "name": "danielroe/airspace",
     "url": "https://github.com/danielroe/airspace",
-    "stars": 171,
+    "stars": 173,
     "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
     "platform": "app"
   },
@@ -1043,9 +1043,16 @@
     "platform": "app"
   },
   {
+    "name": "bingo-js/bingo",
+    "url": "https://github.com/bingo-js/bingo",
+    "stars": 167,
+    "avatar": "https://avatars.githubusercontent.com/u/208052484?s=50&v=4",
+    "platform": "action"
+  },
+  {
     "name": "danielroe/my-bad",
     "url": "https://github.com/danielroe/my-bad",
-    "stars": 165,
+    "stars": 166,
     "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
     "platform": "app"
   },
@@ -1080,7 +1087,7 @@
   {
     "name": "roostorg/coop",
     "url": "https://github.com/roostorg/coop",
-    "stars": 147,
+    "stars": 150,
     "avatar": "https://avatars.githubusercontent.com/u/189051351?s=50&v=4",
     "platform": "action"
   },
@@ -1127,6 +1134,13 @@
     "platform": "app"
   },
   {
+    "name": "MatteoGabriele/agentscan",
+    "url": "https://github.com/MatteoGabriele/agentscan",
+    "stars": 131,
+    "avatar": "https://avatars.githubusercontent.com/u/5337152?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "danielroe/fetchdts",
     "url": "https://github.com/danielroe/fetchdts",
     "stars": 129,
@@ -1134,10 +1148,10 @@
     "platform": "app"
   },
   {
-    "name": "MatteoGabriele/agentscan",
-    "url": "https://github.com/MatteoGabriele/agentscan",
-    "stars": 129,
-    "avatar": "https://avatars.githubusercontent.com/u/5337152?v=4&s=50",
+    "name": "aio-libs/frozenlist",
+    "url": "https://github.com/aio-libs/frozenlist",
+    "stars": 128,
+    "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
   },
   {
@@ -1148,10 +1162,24 @@
     "platform": "action"
   },
   {
-    "name": "aio-libs/frozenlist",
-    "url": "https://github.com/aio-libs/frozenlist",
-    "stars": 127,
-    "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
+    "name": "sveltejs/svelte-eslint-parser",
+    "url": "https://github.com/sveltejs/svelte-eslint-parser",
+    "stars": 126,
+    "avatar": "https://avatars.githubusercontent.com/u/23617963?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "SpiriitLabs/vite-plugin-svg-spritemap",
+    "url": "https://github.com/SpiriitLabs/vite-plugin-svg-spritemap",
+    "stars": 125,
+    "avatar": "https://avatars.githubusercontent.com/u/108736513?s=50&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "danielroe/firstcommit.is",
+    "url": "https://github.com/danielroe/firstcommit.is",
+    "stars": 124,
+    "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
     "platform": "app"
   },
   {
@@ -1169,31 +1197,17 @@
     "platform": "app"
   },
   {
-    "name": "danielroe/firstcommit.is",
-    "url": "https://github.com/danielroe/firstcommit.is",
+    "name": "dubzzz/pure-rand",
+    "url": "https://github.com/dubzzz/pure-rand",
     "stars": 123,
-    "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
+    "avatar": "https://avatars.githubusercontent.com/u/5300235?v=4&s=50",
     "platform": "app"
-  },
-  {
-    "name": "SpiriitLabs/vite-plugin-svg-spritemap",
-    "url": "https://github.com/SpiriitLabs/vite-plugin-svg-spritemap",
-    "stars": 123,
-    "avatar": "https://avatars.githubusercontent.com/u/108736513?s=50&v=4",
-    "platform": "action"
   },
   {
     "name": "danielroe/nuxt-full-static",
     "url": "https://github.com/danielroe/nuxt-full-static",
     "stars": 121,
     "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
-    "platform": "app"
-  },
-  {
-    "name": "dubzzz/pure-rand",
-    "url": "https://github.com/dubzzz/pure-rand",
-    "stars": 121,
-    "avatar": "https://avatars.githubusercontent.com/u/5300235?v=4&s=50",
     "platform": "app"
   },
   {
@@ -1204,6 +1218,13 @@
     "platform": "app"
   },
   {
+    "name": "JoshuaKGoldberg/eslint-plugin-expect-type",
+    "url": "https://github.com/JoshuaKGoldberg/eslint-plugin-expect-type",
+    "stars": 120,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
     "name": "aio-libs/sockjs",
     "url": "https://github.com/aio-libs/sockjs",
     "stars": 117,
@@ -1211,9 +1232,16 @@
     "platform": "app"
   },
   {
+    "name": "michaelfaith/package-json-validator",
+    "url": "https://github.com/michaelfaith/package-json-validator",
+    "stars": 112,
+    "avatar": "https://avatars.githubusercontent.com/u/8071845?s=50&u=3e6a2b508990768695702bb6864e16a2417269e8&v=4",
+    "platform": "action"
+  },
+  {
     "name": "colibri-social/colibri.social",
     "url": "https://github.com/colibri-social/colibri.social",
-    "stars": 101,
+    "stars": 105,
     "avatar": "https://avatars.githubusercontent.com/u/261795258?v=4&s=50",
     "platform": "app"
   },
@@ -1249,8 +1277,8 @@
     "name": "nuxt-modules/kinde",
     "url": "https://github.com/nuxt-modules/kinde",
     "stars": 92,
-    "avatar": "https://avatars.githubusercontent.com/u/111748132?s=50&v=4",
-    "platform": "action"
+    "avatar": "https://avatars.githubusercontent.com/u/111748132?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "danielroe/n3rdle",
@@ -1267,6 +1295,13 @@
     "platform": "app"
   },
   {
+    "name": "danielroe/goff",
+    "url": "https://github.com/danielroe/goff",
+    "stars": 88,
+    "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "danielroe/rollup-plugin-pure",
     "url": "https://github.com/danielroe/rollup-plugin-pure",
     "stars": 88,
@@ -1278,13 +1313,6 @@
     "url": "https://github.com/cherrypy/cherrypy-obsolete",
     "stars": 87,
     "avatar": "https://avatars.githubusercontent.com/u/6617466?v=4&s=50",
-    "platform": "app"
-  },
-  {
-    "name": "danielroe/goff",
-    "url": "https://github.com/danielroe/goff",
-    "stars": 87,
-    "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
     "platform": "app"
   },
   {
@@ -1312,14 +1340,21 @@
     "name": "nuxt-modules/harlem",
     "url": "https://github.com/nuxt-modules/harlem",
     "stars": 83,
-    "avatar": "https://avatars.githubusercontent.com/u/111748132?s=50&v=4",
-    "platform": "action"
+    "avatar": "https://avatars.githubusercontent.com/u/111748132?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "ansible/pylibssh",
     "url": "https://github.com/ansible/pylibssh",
     "stars": 82,
     "avatar": "https://avatars.githubusercontent.com/u/1507452?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "ros-navigation/navigation2_dynamic",
+    "url": "https://github.com/ros-navigation/navigation2_dynamic",
+    "stars": 81,
+    "avatar": "https://avatars.githubusercontent.com/u/150733807?v=4&s=50",
     "platform": "app"
   },
   {
@@ -1330,16 +1365,9 @@
     "platform": "app"
   },
   {
-    "name": "ros-navigation/navigation2_dynamic",
-    "url": "https://github.com/ros-navigation/navigation2_dynamic",
-    "stars": 80,
-    "avatar": "https://avatars.githubusercontent.com/u/150733807?v=4&s=50",
-    "platform": "app"
-  },
-  {
     "name": "npmx-dev/vscode-npmx",
     "url": "https://github.com/npmx-dev/vscode-npmx",
-    "stars": 79,
+    "stars": 80,
     "avatar": "https://avatars.githubusercontent.com/u/257109910?v=4&s=50",
     "platform": "app"
   },
@@ -1372,6 +1400,13 @@
     "platform": "app"
   },
   {
+    "name": "JoshuaKGoldberg/prettier-plugin-curly",
+    "url": "https://github.com/JoshuaKGoldberg/prettier-plugin-curly",
+    "stars": 72,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
     "name": "redspah/HATE",
     "url": "https://github.com/redspah/HATE",
     "stars": 68,
@@ -1379,17 +1414,24 @@
     "platform": "app"
   },
   {
+    "name": "MatteoGabriele/agentscan-action",
+    "url": "https://github.com/MatteoGabriele/agentscan-action",
+    "stars": 67,
+    "avatar": "https://avatars.githubusercontent.com/u/5337152?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "e18e/framework-performance",
+    "url": "https://github.com/e18e/framework-performance",
+    "stars": 66,
+    "avatar": "https://avatars.githubusercontent.com/u/166689785?s=50&v=4",
+    "platform": "action"
+  },
+  {
     "name": "danielroe/nuxt-rebundle",
     "url": "https://github.com/danielroe/nuxt-rebundle",
     "stars": 65,
     "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
-    "platform": "app"
-  },
-  {
-    "name": "MatteoGabriele/agentscan-action",
-    "url": "https://github.com/MatteoGabriele/agentscan-action",
-    "stars": 65,
-    "avatar": "https://avatars.githubusercontent.com/u/5337152?v=4&s=50",
     "platform": "app"
   },
   {
@@ -1403,8 +1445,8 @@
     "name": "nuxt-modules/hanko",
     "url": "https://github.com/nuxt-modules/hanko",
     "stars": 63,
-    "avatar": "https://avatars.githubusercontent.com/u/111748132?s=50&v=4",
-    "platform": "action"
+    "avatar": "https://avatars.githubusercontent.com/u/111748132?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "ansible-community/antsibull-build",
@@ -1428,6 +1470,13 @@
     "platform": "app"
   },
   {
+    "name": "sveltejs/vite-devtools-svelte",
+    "url": "https://github.com/sveltejs/vite-devtools-svelte",
+    "stars": 62,
+    "avatar": "https://avatars.githubusercontent.com/u/23617963?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "danielroe/hello-zero-nuxt",
     "url": "https://github.com/danielroe/hello-zero-nuxt",
     "stars": 61,
@@ -1447,13 +1496,6 @@
     "stars": 60,
     "avatar": "https://avatars.githubusercontent.com/u/40318227?v=4&s=50",
     "platform": "app"
-  },
-  {
-    "name": "e18e/framework-performance",
-    "url": "https://github.com/e18e/framework-performance",
-    "stars": 59,
-    "avatar": "https://avatars.githubusercontent.com/u/166689785?s=50&v=4",
-    "platform": "action"
   },
   {
     "name": "danielroe/nuxt-web-bundle",
@@ -1498,6 +1540,13 @@
     "platform": "app"
   },
   {
+    "name": "JoshuaKGoldberg/eslint-plugin-erasable-syntax-only",
+    "url": "https://github.com/JoshuaKGoldberg/eslint-plugin-erasable-syntax-only",
+    "stars": 53,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
     "name": "node-modules/thunkify-wrap",
     "url": "https://github.com/node-modules/thunkify-wrap",
     "stars": 53,
@@ -1507,7 +1556,7 @@
   {
     "name": "unveil-project/identity",
     "url": "https://github.com/unveil-project/identity",
-    "stars": 51,
+    "stars": 52,
     "avatar": "https://avatars.githubusercontent.com/u/272005597?v=4&s=50",
     "platform": "app"
   },
@@ -1519,17 +1568,24 @@
     "platform": "app"
   },
   {
-    "name": "node-modules/ots",
-    "url": "https://github.com/node-modules/ots",
-    "stars": 48,
-    "avatar": "https://avatars.githubusercontent.com/u/7125868?v=4&s=50",
-    "platform": "app"
+    "name": "JoshuaKGoldberg/formatly",
+    "url": "https://github.com/JoshuaKGoldberg/formatly",
+    "stars": 49,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
   },
   {
     "name": "aio-libs/aiohappyeyeballs",
     "url": "https://github.com/aio-libs/aiohappyeyeballs",
-    "stars": 47,
+    "stars": 48,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "node-modules/ots",
+    "url": "https://github.com/node-modules/ots",
+    "stars": 48,
+    "avatar": "https://avatars.githubusercontent.com/u/7125868?v=4&s=50",
     "platform": "app"
   },
   {
@@ -1582,6 +1638,13 @@
     "platform": "app"
   },
   {
+    "name": "JoshuaKGoldberg/dot-com",
+    "url": "https://github.com/JoshuaKGoldberg/dot-com",
+    "stars": 41,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
     "name": "node-modules/copy-to",
     "url": "https://github.com/node-modules/copy-to",
     "stars": 41,
@@ -1596,6 +1659,13 @@
     "platform": "app"
   },
   {
+    "name": "aio-libs/propcache",
+    "url": "https://github.com/aio-libs/propcache",
+    "stars": 40,
+    "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "itkpi/cakeless",
     "url": "https://github.com/itkpi/cakeless",
     "stars": 40,
@@ -1607,13 +1677,6 @@
     "url": "https://github.com/redspah/meow_hash_cpp",
     "stars": 40,
     "avatar": "https://avatars.githubusercontent.com/u/11236384?v=4&s=50",
-    "platform": "app"
-  },
-  {
-    "name": "aio-libs/propcache",
-    "url": "https://github.com/aio-libs/propcache",
-    "stars": 39,
-    "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
   },
   {
@@ -1642,6 +1705,13 @@
     "url": "https://github.com/huang-julien/vue-onigiri",
     "stars": 37,
     "avatar": "https://avatars.githubusercontent.com/u/63512348?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/nextjs-tailwind-starter",
+    "url": "https://github.com/achingachris/nextjs-tailwind-starter",
+    "stars": 36,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
     "platform": "app"
   },
   {
@@ -1708,6 +1778,13 @@
     "platform": "app"
   },
   {
+    "name": "node-modules/humanize-ms",
+    "url": "https://github.com/node-modules/humanize-ms",
+    "stars": 33,
+    "avatar": "https://avatars.githubusercontent.com/u/7125868?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "node-modules/java.io",
     "url": "https://github.com/node-modules/java.io",
     "stars": 33,
@@ -1736,11 +1813,11 @@
     "platform": "app"
   },
   {
-    "name": "node-modules/humanize-ms",
-    "url": "https://github.com/node-modules/humanize-ms",
+    "name": "JoshuaKGoldberg/refined-saved-replies",
+    "url": "https://github.com/JoshuaKGoldberg/refined-saved-replies",
     "stars": 32,
-    "avatar": "https://avatars.githubusercontent.com/u/7125868?v=4&s=50",
-    "platform": "app"
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
   },
   {
     "name": "open-navigation/opennav_robotics_workload_benchmark",
@@ -1771,17 +1848,17 @@
     "platform": "app"
   },
   {
+    "name": "ros-navigation/nav2_minimal_turtlebot_simulation",
+    "url": "https://github.com/ros-navigation/nav2_minimal_turtlebot_simulation",
+    "stars": 30,
+    "avatar": "https://avatars.githubusercontent.com/u/150733807?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "danielroe/trellis-valet-driver",
     "url": "https://github.com/danielroe/trellis-valet-driver",
     "stars": 29,
     "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
-    "platform": "app"
-  },
-  {
-    "name": "ros-navigation/nav2_minimal_turtlebot_simulation",
-    "url": "https://github.com/ros-navigation/nav2_minimal_turtlebot_simulation",
-    "stars": 29,
-    "avatar": "https://avatars.githubusercontent.com/u/150733807?v=4&s=50",
     "platform": "app"
   },
   {
@@ -1816,8 +1893,8 @@
     "name": "nuxt/renovate-config-nuxt",
     "url": "https://github.com/nuxt/renovate-config-nuxt",
     "stars": 27,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "node-modules/ready-callback",
@@ -1832,6 +1909,20 @@
     "stars": 26,
     "avatar": "https://avatars.githubusercontent.com/u/7125868?v=4&s=50",
     "platform": "app"
+  },
+  {
+    "name": "open-navigation/opennav_amd_semantic_navigation",
+    "url": "https://github.com/open-navigation/opennav_amd_semantic_navigation",
+    "stars": 26,
+    "avatar": "https://avatars.githubusercontent.com/u/62168404?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "JoshuaKGoldberg/ts-function-inliner",
+    "url": "https://github.com/JoshuaKGoldberg/ts-function-inliner",
+    "stars": 25,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
   },
   {
     "name": "node-modules/serialize-json",
@@ -1883,6 +1974,13 @@
     "platform": "app"
   },
   {
+    "name": "made-in-common/clickable-path",
+    "url": "https://github.com/made-in-common/clickable-path",
+    "stars": 24,
+    "avatar": "https://avatars.githubusercontent.com/u/359246012?s=50&v=4",
+    "platform": "action"
+  },
+  {
     "name": "aio-libs/aioga",
     "url": "https://github.com/aio-libs/aioga",
     "stars": 23,
@@ -1929,13 +2027,6 @@
     "url": "https://github.com/colibri-social/appview",
     "stars": 22,
     "avatar": "https://avatars.githubusercontent.com/u/261795258?v=4&s=50",
-    "platform": "app"
-  },
-  {
-    "name": "danielroe/clickable-path",
-    "url": "https://github.com/danielroe/clickable-path",
-    "stars": 22,
-    "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
     "platform": "app"
   },
   {
@@ -2051,6 +2142,27 @@
     "platform": "app"
   },
   {
+    "name": "achingachris/django-starter",
+    "url": "https://github.com/achingachris/django-starter",
+    "stars": 18,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "JoshuaKGoldberg/github-username-to-emails",
+    "url": "https://github.com/JoshuaKGoldberg/github-username-to-emails",
+    "stars": 18,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/wifi-share-link",
+    "url": "https://github.com/JoshuaKGoldberg/wifi-share-link",
+    "stars": 18,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
     "name": "node-modules/jdwp",
     "url": "https://github.com/node-modules/jdwp",
     "stars": 18,
@@ -2100,6 +2212,13 @@
     "platform": "app"
   },
   {
+    "name": "michaelfaith/eslint-fix-utils",
+    "url": "https://github.com/michaelfaith/eslint-fix-utils",
+    "stars": 17,
+    "avatar": "https://avatars.githubusercontent.com/u/8071845?s=50&u=3e6a2b508990768695702bb6864e16a2417269e8&v=4",
+    "platform": "action"
+  },
+  {
     "name": "node-modules/time-profile",
     "url": "https://github.com/node-modules/time-profile",
     "stars": 17,
@@ -2121,6 +2240,13 @@
     "platform": "app"
   },
   {
+    "name": "JoshuaKGoldberg/all-contributors-auto-action",
+    "url": "https://github.com/JoshuaKGoldberg/all-contributors-auto-action",
+    "stars": 16,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
     "name": "node-modules/qps",
     "url": "https://github.com/node-modules/qps",
     "stars": 16,
@@ -2131,14 +2257,14 @@
     "name": "nuxt/example-layers-monorepo",
     "url": "https://github.com/nuxt/example-layers-monorepo",
     "stars": 16,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
+    "platform": "app"
   },
   {
-    "name": "open-navigation/opennav_amd_semantic_navigation",
-    "url": "https://github.com/open-navigation/opennav_amd_semantic_navigation",
+    "name": "sanitizers/patchback-github-app",
+    "url": "https://github.com/sanitizers/patchback-github-app",
     "stars": 16,
-    "avatar": "https://avatars.githubusercontent.com/u/62168404?v=4&s=50",
+    "avatar": "https://avatars.githubusercontent.com/u/40318227?v=4&s=50",
     "platform": "app"
   },
   {
@@ -2177,13 +2303,6 @@
     "platform": "app"
   },
   {
-    "name": "sanitizers/patchback-github-app",
-    "url": "https://github.com/sanitizers/patchback-github-app",
-    "stars": 15,
-    "avatar": "https://avatars.githubusercontent.com/u/40318227?v=4&s=50",
-    "platform": "app"
-  },
-  {
     "name": "ansible-community/sphinx_ansible_theme",
     "url": "https://github.com/ansible-community/sphinx_ansible_theme",
     "stars": 14,
@@ -2210,6 +2329,13 @@
     "stars": 14,
     "avatar": "https://avatars.githubusercontent.com/u/7125868?v=4&s=50",
     "platform": "app"
+  },
+  {
+    "name": "JoshuaKGoldberg/should-semantic-release",
+    "url": "https://github.com/JoshuaKGoldberg/should-semantic-release",
+    "stars": 13,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
   },
   {
     "name": "node-modules/logfilestream",
@@ -2247,6 +2373,13 @@
     "platform": "app"
   },
   {
+    "name": "unveil-project/interlinked",
+    "url": "https://github.com/unveil-project/interlinked",
+    "stars": 13,
+    "avatar": "https://avatars.githubusercontent.com/u/272005597?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "aio-libs/aiohttp-apischema",
     "url": "https://github.com/aio-libs/aiohttp-apischema",
     "stars": 12,
@@ -2259,6 +2392,13 @@
     "stars": 12,
     "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
     "platform": "app"
+  },
+  {
+    "name": "JoshuaKGoldberg/import-local-or-npx",
+    "url": "https://github.com/JoshuaKGoldberg/import-local-or-npx",
+    "stars": 12,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
   },
   {
     "name": "node-modules/zlogger",
@@ -2275,11 +2415,11 @@
     "platform": "app"
   },
   {
-    "name": "unveil-project/interlinked",
-    "url": "https://github.com/unveil-project/interlinked",
-    "stars": 12,
-    "avatar": "https://avatars.githubusercontent.com/u/272005597?v=4&s=50",
-    "platform": "app"
+    "name": "JoshuaKGoldberg/are-docs-informative",
+    "url": "https://github.com/JoshuaKGoldberg/are-docs-informative",
+    "stars": 11,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
   },
   {
     "name": "node-modules/connection",
@@ -2336,6 +2476,20 @@
     "stars": 10,
     "avatar": "https://avatars.githubusercontent.com/u/28706372?v=4&s=50",
     "platform": "app"
+  },
+  {
+    "name": "JoshuaKGoldberg/debug-for-file",
+    "url": "https://github.com/JoshuaKGoldberg/debug-for-file",
+    "stars": 10,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/release-it-action",
+    "url": "https://github.com/JoshuaKGoldberg/release-it-action",
+    "stars": 10,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
   },
   {
     "name": "MatteoGabriele/agentscan-text-action",
@@ -2415,6 +2569,13 @@
     "platform": "app"
   },
   {
+    "name": "JoshuaKGoldberg/tidelift-me-up-site",
+    "url": "https://github.com/JoshuaKGoldberg/tidelift-me-up-site",
+    "stars": 9,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
     "name": "node-modules/error-formatter",
     "url": "https://github.com/node-modules/error-formatter",
     "stars": 9,
@@ -2426,6 +2587,20 @@
     "url": "https://github.com/node-modules/node-homedir",
     "stars": 9,
     "avatar": "https://avatars.githubusercontent.com/u/7125868?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/openstreetmap-nextjs",
+    "url": "https://github.com/achingachris/openstreetmap-nextjs",
+    "stars": 8,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/treact-react-templates",
+    "url": "https://github.com/achingachris/treact-react-templates",
+    "stars": 8,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
     "platform": "app"
   },
   {
@@ -2469,6 +2644,20 @@
     "stars": 8,
     "avatar": "https://avatars.githubusercontent.com/u/55991794?v=4&s=50",
     "platform": "app"
+  },
+  {
+    "name": "JoshuaKGoldberg/console-table-without-index",
+    "url": "https://github.com/JoshuaKGoldberg/console-table-without-index",
+    "stars": 8,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/tidelift-me-up",
+    "url": "https://github.com/JoshuaKGoldberg/tidelift-me-up",
+    "stars": 8,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
   },
   {
     "name": "node-modules/auto-correct",
@@ -2576,6 +2765,27 @@
     "platform": "app"
   },
   {
+    "name": "JoshuaKGoldberg/github-username-to-emails-site",
+    "url": "https://github.com/JoshuaKGoldberg/github-username-to-emails-site",
+    "stars": 7,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/JoshuaKGoldberg",
+    "url": "https://github.com/JoshuaKGoldberg/JoshuaKGoldberg",
+    "stars": 7,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/prune-github-notifications",
+    "url": "https://github.com/JoshuaKGoldberg/prune-github-notifications",
+    "stars": 7,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
     "name": "node-modules/memory-tripwire",
     "url": "https://github.com/node-modules/memory-tripwire",
     "stars": 7,
@@ -2625,6 +2835,13 @@
     "platform": "app"
   },
   {
+    "name": "achingachris/reactecommerce",
+    "url": "https://github.com/achingachris/reactecommerce",
+    "stars": 6,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "aio-libs/get-releasenote",
     "url": "https://github.com/aio-libs/get-releasenote",
     "stars": 6,
@@ -2636,13 +2853,6 @@
     "url": "https://github.com/ansible-community/ansible-pygments",
     "stars": 6,
     "avatar": "https://avatars.githubusercontent.com/u/36424623?v=4&s=50",
-    "platform": "app"
-  },
-  {
-    "name": "dajiaohuang/repostew",
-    "url": "https://github.com/dajiaohuang/repostew",
-    "stars": 6,
-    "avatar": "https://avatars.githubusercontent.com/u/108231307?v=4&s=50",
     "platform": "app"
   },
   {
@@ -2681,6 +2891,34 @@
     "platform": "app"
   },
   {
+    "name": "JoshuaKGoldberg/cspell-populate-words",
+    "url": "https://github.com/JoshuaKGoldberg/cspell-populate-words",
+    "stars": 6,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/get-github-auth-token",
+    "url": "https://github.com/JoshuaKGoldberg/get-github-auth-token",
+    "stars": 6,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/notion-rich-text-to-markdown",
+    "url": "https://github.com/JoshuaKGoldberg/notion-rich-text-to-markdown",
+    "stars": 6,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/package-json-validator-cli",
+    "url": "https://github.com/JoshuaKGoldberg/package-json-validator-cli",
+    "stars": 6,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
     "name": "node-modules/onelogger",
     "url": "https://github.com/node-modules/onelogger",
     "stars": 6,
@@ -2698,8 +2936,15 @@
     "name": "nuxt/.github",
     "url": "https://github.com/nuxt/.github",
     "stars": 6,
-    "avatar": "https://avatars.githubusercontent.com/u/23360933?s=50&v=4",
-    "platform": "action"
+    "avatar": "https://avatars.githubusercontent.com/u/23360933?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "open-navigation/opennav_teach_and_repeat",
+    "url": "https://github.com/open-navigation/opennav_teach_and_repeat",
+    "stars": 6,
+    "avatar": "https://avatars.githubusercontent.com/u/62168404?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "recaptime-dev/vaultwarden-docker",
@@ -2737,6 +2982,13 @@
     "platform": "app"
   },
   {
+    "name": "dajiaohuang/repostew",
+    "url": "https://github.com/dajiaohuang/repostew",
+    "stars": 5,
+    "avatar": "https://avatars.githubusercontent.com/u/108231307?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "danielroe/advanced-apps-vueconf-2025",
     "url": "https://github.com/danielroe/advanced-apps-vueconf-2025",
     "stars": 5,
@@ -2765,6 +3017,20 @@
     "platform": "app"
   },
   {
+    "name": "JoshuaKGoldberg/github-sponsors-to-markdown",
+    "url": "https://github.com/JoshuaKGoldberg/github-sponsors-to-markdown",
+    "stars": 5,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/zod-tsconfig",
+    "url": "https://github.com/JoshuaKGoldberg/zod-tsconfig",
+    "stars": 5,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
     "name": "MatteoGabriele/agentscan-logs",
     "url": "https://github.com/MatteoGabriele/agentscan-logs",
     "stars": 5,
@@ -2783,13 +3049,6 @@
     "url": "https://github.com/node-modules/urlmock",
     "stars": 5,
     "avatar": "https://avatars.githubusercontent.com/u/7125868?v=4&s=50",
-    "platform": "app"
-  },
-  {
-    "name": "open-navigation/opennav_teach_and_repeat",
-    "url": "https://github.com/open-navigation/opennav_teach_and_repeat",
-    "stars": 5,
-    "avatar": "https://avatars.githubusercontent.com/u/62168404?v=4&s=50",
     "platform": "app"
   },
   {
@@ -2814,11 +3073,25 @@
     "platform": "app"
   },
   {
-    "name": "zhcndoc/nuxt",
-    "url": "https://github.com/zhcndoc/nuxt",
-    "stars": 5,
-    "avatar": "https://avatars.githubusercontent.com/u/167881517?s=50&v=4",
-    "platform": "action"
+    "name": "achingachris/bloger",
+    "url": "https://github.com/achingachris/bloger",
+    "stars": 4,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/covid19-stats",
+    "url": "https://github.com/achingachris/covid19-stats",
+    "stars": 4,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/javascript",
+    "url": "https://github.com/achingachris/javascript",
+    "stars": 4,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "aio-libs/aiohttp-theme",
@@ -2833,6 +3106,13 @@
     "stars": 4,
     "avatar": "https://avatars.githubusercontent.com/u/7049303?v=4&s=50",
     "platform": "app"
+  },
+  {
+    "name": "bingo-js/created-typescript-app-everything",
+    "url": "https://github.com/bingo-js/created-typescript-app-everything",
+    "stars": 4,
+    "avatar": "https://avatars.githubusercontent.com/u/208052484?s=50&v=4",
+    "platform": "action"
   },
   {
     "name": "danielroe/_productivity_app",
@@ -2919,6 +3199,41 @@
     "platform": "app"
   },
   {
+    "name": "JoshuaKGoldberg/all-contributors-for-repository",
+    "url": "https://github.com/JoshuaKGoldberg/all-contributors-for-repository",
+    "stars": 4,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/description-to-co-authors",
+    "url": "https://github.com/JoshuaKGoldberg/description-to-co-authors",
+    "stars": 4,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/prettier-plugin-padding-lines",
+    "url": "https://github.com/JoshuaKGoldberg/prettier-plugin-padding-lines",
+    "stars": 4,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/text-table-fast",
+    "url": "https://github.com/JoshuaKGoldberg/text-table-fast",
+    "stars": 4,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/without-undefined-properties",
+    "url": "https://github.com/JoshuaKGoldberg/without-undefined-properties",
+    "stars": 4,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
     "name": "node-modules/aggregate-base",
     "url": "https://github.com/node-modules/aggregate-base",
     "stars": 4,
@@ -2968,6 +3283,13 @@
     "platform": "app"
   },
   {
+    "name": "webknjaz/.me",
+    "url": "https://github.com/webknjaz/.me",
+    "stars": 4,
+    "avatar": "https://avatars.githubusercontent.com/u/578543?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "webknjaz/ansible-galaxy-collection-resolver",
     "url": "https://github.com/webknjaz/ansible-galaxy-collection-resolver",
     "stars": 4,
@@ -2986,6 +3308,76 @@
     "url": "https://github.com/webknjaz/docker-freecad-cli",
     "stars": 4,
     "avatar": "https://avatars.githubusercontent.com/u/578543?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/achingachris",
+    "url": "https://github.com/achingachris/achingachris",
+    "stars": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/awesome-list-for-all-awesome-lists",
+    "url": "https://github.com/achingachris/awesome-list-for-all-awesome-lists",
+    "stars": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/convert-html-to-nextjs",
+    "url": "https://github.com/achingachris/convert-html-to-nextjs",
+    "stars": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/dad-jokes",
+    "url": "https://github.com/achingachris/dad-jokes",
+    "stars": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/fetch-and-get",
+    "url": "https://github.com/achingachris/fetch-and-get",
+    "stars": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/fetch-api-demo",
+    "url": "https://github.com/achingachris/fetch-api-demo",
+    "stars": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/jobs",
+    "url": "https://github.com/achingachris/jobs",
+    "stars": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/netflix-clone",
+    "url": "https://github.com/achingachris/netflix-clone",
+    "stars": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/react-typescript-starter",
+    "url": "https://github.com/achingachris/react-typescript-starter",
+    "stars": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/startbootstrap-template-ui",
+    "url": "https://github.com/achingachris/startbootstrap-template-ui",
+    "stars": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
     "platform": "app"
   },
   {
@@ -3092,6 +3484,48 @@
     "stars": 3,
     "avatar": "https://avatars.githubusercontent.com/u/12073380?v=4&s=50",
     "platform": "app"
+  },
+  {
+    "name": "JoshuaKGoldberg/co-author-to-username",
+    "url": "https://github.com/JoshuaKGoldberg/co-author-to-username",
+    "stars": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/formatly-on-demand",
+    "url": "https://github.com/JoshuaKGoldberg/formatly-on-demand",
+    "stars": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/npm-username-to-packages",
+    "url": "https://github.com/JoshuaKGoldberg/npm-username-to-packages",
+    "stars": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/object-strings-deep",
+    "url": "https://github.com/JoshuaKGoldberg/object-strings-deep",
+    "stars": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/populate-all-contributors-for-repository",
+    "url": "https://github.com/JoshuaKGoldberg/populate-all-contributors-for-repository",
+    "stars": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/remove-dependencies",
+    "url": "https://github.com/JoshuaKGoldberg/remove-dependencies",
+    "stars": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
   },
   {
     "name": "kpi-web-guild/django-girls-blog-mike-011",
@@ -3241,13 +3675,6 @@
     "platform": "app"
   },
   {
-    "name": "webknjaz/.me",
-    "url": "https://github.com/webknjaz/.me",
-    "stars": 3,
-    "avatar": "https://avatars.githubusercontent.com/u/578543?v=4&s=50",
-    "platform": "app"
-  },
-  {
     "name": "webknjaz/ep2024-multilock-toy-template",
     "url": "https://github.com/webknjaz/ep2024-multilock-toy-template",
     "stars": 3,
@@ -3283,11 +3710,109 @@
     "platform": "app"
   },
   {
-    "name": "zhcndoc/nuxt-docs",
-    "url": "https://github.com/zhcndoc/nuxt-docs",
-    "stars": 3,
-    "avatar": "https://avatars.githubusercontent.com/u/167881517?s=50&v=4",
-    "platform": "action"
+    "name": "achingachris/articles",
+    "url": "https://github.com/achingachris/articles",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/bitmoji-nextjs",
+    "url": "https://github.com/achingachris/bitmoji-nextjs",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/bootstrap-templates",
+    "url": "https://github.com/achingachris/bootstrap-templates",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/brickwall-security",
+    "url": "https://github.com/achingachris/brickwall-security",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/datasciencelearninghub",
+    "url": "https://github.com/achingachris/datasciencelearninghub",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/express-notes-taking",
+    "url": "https://github.com/achingachris/express-notes-taking",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/FetchAPI-series",
+    "url": "https://github.com/achingachris/FetchAPI-series",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/githubfinder",
+    "url": "https://github.com/achingachris/githubfinder",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/Guide-to-Web-Development",
+    "url": "https://github.com/achingachris/Guide-to-Web-Development",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/hashnode-api",
+    "url": "https://github.com/achingachris/hashnode-api",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/learning-python",
+    "url": "https://github.com/achingachris/learning-python",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/people-with-names",
+    "url": "https://github.com/achingachris/people-with-names",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/remove-bg-image",
+    "url": "https://github.com/achingachris/remove-bg-image",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/thecodefather",
+    "url": "https://github.com/achingachris/thecodefather",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/vue-crash",
+    "url": "https://github.com/achingachris/vue-crash",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
   },
   {
     "name": "aio-libs/aiohttp-asyncmdnsresolver",
@@ -3477,6 +4002,62 @@
     "stars": 2,
     "avatar": "https://avatars.githubusercontent.com/u/12073380?v=4&s=50",
     "platform": "app"
+  },
+  {
+    "name": "JoshuaKGoldberg/all-contributors-inferred",
+    "url": "https://github.com/JoshuaKGoldberg/all-contributors-inferred",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/all-properties-lazy",
+    "url": "https://github.com/JoshuaKGoldberg/all-properties-lazy",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/github-default-labels",
+    "url": "https://github.com/JoshuaKGoldberg/github-default-labels",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/new-github-repository",
+    "url": "https://github.com/JoshuaKGoldberg/new-github-repository",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/octokit-from-auth",
+    "url": "https://github.com/JoshuaKGoldberg/octokit-from-auth",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/package-change-detector-action",
+    "url": "https://github.com/JoshuaKGoldberg/package-change-detector-action",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/set-github-repository-labels",
+    "url": "https://github.com/JoshuaKGoldberg/set-github-repository-labels",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/terminal-reprint",
+    "url": "https://github.com/JoshuaKGoldberg/terminal-reprint",
+    "stars": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
   },
   {
     "name": "kpi-web-guild/devspace",
@@ -3675,6 +4256,300 @@
     "platform": "app"
   },
   {
+    "name": "achingachris/AI-ML-Bootcamp",
+    "url": "https://github.com/achingachris/AI-ML-Bootcamp",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/airspace-strapi",
+    "url": "https://github.com/achingachris/airspace-strapi",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/airSryder-frontend",
+    "url": "https://github.com/achingachris/airSryder-frontend",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/angular-getting-started",
+    "url": "https://github.com/achingachris/angular-getting-started",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/angular-heroes",
+    "url": "https://github.com/achingachris/angular-heroes",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/blog-in-ecommerce-with-medusa-demo",
+    "url": "https://github.com/achingachris/blog-in-ecommerce-with-medusa-demo",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/bootstrap-examples",
+    "url": "https://github.com/achingachris/bootstrap-examples",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/c-sharp",
+    "url": "https://github.com/achingachris/c-sharp",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/chrome-extension",
+    "url": "https://github.com/achingachris/chrome-extension",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/developer-resources",
+    "url": "https://github.com/achingachris/developer-resources",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/django-demo",
+    "url": "https://github.com/achingachris/django-demo",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/django-heroku-template",
+    "url": "https://github.com/achingachris/django-heroku-template",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/Django-Polls-Tutorials",
+    "url": "https://github.com/achingachris/Django-Polls-Tutorials",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/django-rest-authentication",
+    "url": "https://github.com/achingachris/django-rest-authentication",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/express-mdn-documentation-tutorial",
+    "url": "https://github.com/achingachris/express-mdn-documentation-tutorial",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/gdsc-strathmore-hacktoberfest",
+    "url": "https://github.com/achingachris/gdsc-strathmore-hacktoberfest",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/image-text-blur",
+    "url": "https://github.com/achingachris/image-text-blur",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/intro-react",
+    "url": "https://github.com/achingachris/intro-react",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/ledger-generator",
+    "url": "https://github.com/achingachris/ledger-generator",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/messenger-bot",
+    "url": "https://github.com/achingachris/messenger-bot",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/myRepos",
+    "url": "https://github.com/achingachris/myRepos",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/myscrip-Tures",
+    "url": "https://github.com/achingachris/myscrip-Tures",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/next-bootstrap-template",
+    "url": "https://github.com/achingachris/next-bootstrap-template",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/primary-school",
+    "url": "https://github.com/achingachris/primary-school",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/Python-Random-Code-Password-Generator",
+    "url": "https://github.com/achingachris/Python-Random-Code-Password-Generator",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/quiz-web-app",
+    "url": "https://github.com/achingachris/quiz-web-app",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/random-meal-generator",
+    "url": "https://github.com/achingachris/random-meal-generator",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/react-admin",
+    "url": "https://github.com/achingachris/react-admin",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/react-layout-demo",
+    "url": "https://github.com/achingachris/react-layout-demo",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/react-portfolio-template",
+    "url": "https://github.com/achingachris/react-portfolio-template",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/restfull-api-node",
+    "url": "https://github.com/achingachris/restfull-api-node",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/space-nextjs-template",
+    "url": "https://github.com/achingachris/space-nextjs-template",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/sryderAPI",
+    "url": "https://github.com/achingachris/sryderAPI",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/stunning-invention4pythonClass",
+    "url": "https://github.com/achingachris/stunning-invention4pythonClass",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/the-shop-server",
+    "url": "https://github.com/achingachris/the-shop-server",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/the-store",
+    "url": "https://github.com/achingachris/the-store",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/traversy-breaking-bad-cast",
+    "url": "https://github.com/achingachris/traversy-breaking-bad-cast",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/usestate-demo",
+    "url": "https://github.com/achingachris/usestate-demo",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/video-thumbnail-preview-cloudinary-nextjs",
+    "url": "https://github.com/achingachris/video-thumbnail-preview-cloudinary-nextjs",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/web-patterns",
+    "url": "https://github.com/achingachris/web-patterns",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/week-1-phase-4-code-challenge",
+    "url": "https://github.com/achingachris/week-1-phase-4-code-challenge",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/wikiedia-serach",
+    "url": "https://github.com/achingachris/wikiedia-serach",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "aio-libs/aio-libs.github.io",
     "url": "https://github.com/aio-libs/aio-libs.github.io",
     "stars": 1,
@@ -3722,13 +4597,6 @@
     "stars": 1,
     "avatar": "https://avatars.githubusercontent.com/u/1507452?v=4&s=50",
     "platform": "app"
-  },
-  {
-    "name": "Antidington/RSSHub-personal",
-    "url": "https://github.com/Antidington/RSSHub-personal",
-    "stars": 1,
-    "avatar": "https://avatars.githubusercontent.com/u/74341267?s=50&u=d1446798b7b1a17d2221b6ab1ac36567f0097fea&v=4",
-    "platform": "action"
   },
   {
     "name": "cherrypy/cherrypy-cors",
@@ -3960,6 +4828,20 @@
     "stars": 1,
     "avatar": "https://avatars.githubusercontent.com/u/12073380?v=4&s=50",
     "platform": "app"
+  },
+  {
+    "name": "JoshuaKGoldberg/draft-pull-request-once-action",
+    "url": "https://github.com/JoshuaKGoldberg/draft-pull-request-once-action",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
+  },
+  {
+    "name": "JoshuaKGoldberg/goldberg-snarks",
+    "url": "https://github.com/JoshuaKGoldberg/goldberg-snarks",
+    "stars": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/3335181?s=50&u=79e7093da4924234f9ed48e1924694397909f73d&v=4",
+    "platform": "action"
   },
   {
     "name": "kpi-web-guild/django-girls-blog-artisodua",
@@ -4508,6 +5390,895 @@
     "platform": "action"
   },
   {
+    "name": "achingachris/2-factor-auth",
+    "url": "https://github.com/achingachris/2-factor-auth",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/A-Happy-BirthDay-Android-App",
+    "url": "https://github.com/achingachris/A-Happy-BirthDay-Android-App",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/airshopnext-native",
+    "url": "https://github.com/achingachris/airshopnext-native",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/airspacenext-server",
+    "url": "https://github.com/achingachris/airspacenext-server",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/android-hello-world",
+    "url": "https://github.com/achingachris/android-hello-world",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/angular-and-gemini-ai-api",
+    "url": "https://github.com/achingachris/angular-and-gemini-ai-api",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/answer-my-questions",
+    "url": "https://github.com/achingachris/answer-my-questions",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/blockchain-bootcamp",
+    "url": "https://github.com/achingachris/blockchain-bootcamp",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/booksapp",
+    "url": "https://github.com/achingachris/booksapp",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/callforspeakers",
+    "url": "https://github.com/achingachris/callforspeakers",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/cards-Layout",
+    "url": "https://github.com/achingachris/cards-Layout",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/chris.docs",
+    "url": "https://github.com/achingachris/chris.docs",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/chrisair-blog",
+    "url": "https://github.com/achingachris/chrisair-blog",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/cloudinary-on-strapi",
+    "url": "https://github.com/achingachris/cloudinary-on-strapi",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/community-server",
+    "url": "https://github.com/achingachris/community-server",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/complains-admin",
+    "url": "https://github.com/achingachris/complains-admin",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/contacts",
+    "url": "https://github.com/achingachris/contacts",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/csv-analyser-javascript",
+    "url": "https://github.com/achingachris/csv-analyser-javascript",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/data-fetching-react",
+    "url": "https://github.com/achingachris/data-fetching-react",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/DeutschChat",
+    "url": "https://github.com/achingachris/DeutschChat",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/django-chrisdevcode",
+    "url": "https://github.com/achingachris/django-chrisdevcode",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/django-mongodb",
+    "url": "https://github.com/achingachris/django-mongodb",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/django-polls",
+    "url": "https://github.com/achingachris/django-polls",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/django-react-shop",
+    "url": "https://github.com/achingachris/django-react-shop",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/djangoforapis",
+    "url": "https://github.com/achingachris/djangoforapis",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/dvd-rails",
+    "url": "https://github.com/achingachris/dvd-rails",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/etl-tool",
+    "url": "https://github.com/achingachris/etl-tool",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/events-backend",
+    "url": "https://github.com/achingachris/events-backend",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/events-front",
+    "url": "https://github.com/achingachris/events-front",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/express-starter",
+    "url": "https://github.com/achingachris/express-starter",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/fish-hack",
+    "url": "https://github.com/achingachris/fish-hack",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/flat-beer",
+    "url": "https://github.com/achingachris/flat-beer",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/form.is_valid",
+    "url": "https://github.com/achingachris/form.is_valid",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/gatsby-starter-ecommerce",
+    "url": "https://github.com/achingachris/gatsby-starter-ecommerce",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/geo-weather",
+    "url": "https://github.com/achingachris/geo-weather",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/gh-readme-stats",
+    "url": "https://github.com/achingachris/gh-readme-stats",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/github-api",
+    "url": "https://github.com/achingachris/github-api",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/github-cards",
+    "url": "https://github.com/achingachris/github-cards",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/github-move",
+    "url": "https://github.com/achingachris/github-move",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/github-pages",
+    "url": "https://github.com/achingachris/github-pages",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/googlemaps-nuxtjs",
+    "url": "https://github.com/achingachris/googlemaps-nuxtjs",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/hashcode-2022-attempts",
+    "url": "https://github.com/achingachris/hashcode-2022-attempts",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/Hello-Android",
+    "url": "https://github.com/achingachris/Hello-Android",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/hyperion-newsletter-layout",
+    "url": "https://github.com/achingachris/hyperion-newsletter-layout",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/i-still-dont-know-flutter",
+    "url": "https://github.com/achingachris/i-still-dont-know-flutter",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/image-gallery-django",
+    "url": "https://github.com/achingachris/image-gallery-django",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/image-gallery-react",
+    "url": "https://github.com/achingachris/image-gallery-react",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/image-text-add",
+    "url": "https://github.com/achingachris/image-text-add",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/iWalk",
+    "url": "https://github.com/achingachris/iWalk",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/jamblog-client",
+    "url": "https://github.com/achingachris/jamblog-client",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/jamstack-hackathon-2022-hackmamba",
+    "url": "https://github.com/achingachris/jamstack-hackathon-2022-hackmamba",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/jQuery.0",
+    "url": "https://github.com/achingachris/jQuery.0",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/js-19-covid-estimator",
+    "url": "https://github.com/achingachris/js-19-covid-estimator",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/js-github-action",
+    "url": "https://github.com/achingachris/js-github-action",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/just_a_cart",
+    "url": "https://github.com/achingachris/just_a_cart",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/just_an_input",
+    "url": "https://github.com/achingachris/just_an_input",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/kanban",
+    "url": "https://github.com/achingachris/kanban",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/kta",
+    "url": "https://github.com/achingachris/kta",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/lazyload-images-html",
+    "url": "https://github.com/achingachris/lazyload-images-html",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/location-based-flutter-app",
+    "url": "https://github.com/achingachris/location-based-flutter-app",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/matcher",
+    "url": "https://github.com/achingachris/matcher",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/mercy2.0-front",
+    "url": "https://github.com/achingachris/mercy2.0-front",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/mern-stack",
+    "url": "https://github.com/achingachris/mern-stack",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/mpesa-daraja-3.0",
+    "url": "https://github.com/achingachris/mpesa-daraja-3.0",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/msa_youth_django",
+    "url": "https://github.com/achingachris/msa_youth_django",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/mySchool",
+    "url": "https://github.com/achingachris/mySchool",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/myshop",
+    "url": "https://github.com/achingachris/myshop",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/native-expo",
+    "url": "https://github.com/achingachris/native-expo",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/next-13-auth-with-appwrite",
+    "url": "https://github.com/achingachris/next-13-auth-with-appwrite",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/next-bootstrap-starter",
+    "url": "https://github.com/achingachris/next-bootstrap-starter",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/next-gh-pages",
+    "url": "https://github.com/achingachris/next-gh-pages",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/next-js-sanity-ecommerce",
+    "url": "https://github.com/achingachris/next-js-sanity-ecommerce",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/node-bootstrap-starter",
+    "url": "https://github.com/achingachris/node-bootstrap-starter",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/node-express-course",
+    "url": "https://github.com/achingachris/node-express-course",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/noded",
+    "url": "https://github.com/achingachris/noded",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/nodejs-graphql",
+    "url": "https://github.com/achingachris/nodejs-graphql",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/nuxt-google-maps-demo",
+    "url": "https://github.com/achingachris/nuxt-google-maps-demo",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/offline-first-demo",
+    "url": "https://github.com/achingachris/offline-first-demo",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/OOP-2-Assignment-1",
+    "url": "https://github.com/achingachris/OOP-2-Assignment-1",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/open-graph-images",
+    "url": "https://github.com/achingachris/open-graph-images",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/osm-react",
+    "url": "https://github.com/achingachris/osm-react",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/phase2-project-jsondb",
+    "url": "https://github.com/achingachris/phase2-project-jsondb",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/phase2-project-react",
+    "url": "https://github.com/achingachris/phase2-project-react",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/phase2-week1-codechallenge",
+    "url": "https://github.com/achingachris/phase2-week1-codechallenge",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/phase2-week2-codechallenge",
+    "url": "https://github.com/achingachris/phase2-week2-codechallenge",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/photo-album-studio",
+    "url": "https://github.com/achingachris/photo-album-studio",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/product-review-project",
+    "url": "https://github.com/achingachris/product-review-project",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/pwa-demo-syt",
+    "url": "https://github.com/achingachris/pwa-demo-syt",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/python",
+    "url": "https://github.com/achingachris/python",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/rabah",
+    "url": "https://github.com/achingachris/rabah",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/rails-on-railway",
+    "url": "https://github.com/achingachris/rails-on-railway",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/react_admin_template",
+    "url": "https://github.com/achingachris/react_admin_template",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/react-bootstrap-examples",
+    "url": "https://github.com/achingachris/react-bootstrap-examples",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/react-cloudinary",
+    "url": "https://github.com/achingachris/react-cloudinary",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/react-dashboard",
+    "url": "https://github.com/achingachris/react-dashboard",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/react-express-starter",
+    "url": "https://github.com/achingachris/react-express-starter",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/react-tutorial",
+    "url": "https://github.com/achingachris/react-tutorial",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/remix-og-images",
+    "url": "https://github.com/achingachris/remix-og-images",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/remove-background-image",
+    "url": "https://github.com/achingachris/remove-background-image",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/ruby-challenge-00",
+    "url": "https://github.com/achingachris/ruby-challenge-00",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/ruby-mall",
+    "url": "https://github.com/achingachris/ruby-mall",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/shadcn-bootstrap",
+    "url": "https://github.com/achingachris/shadcn-bootstrap",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/smart-contract-demo",
+    "url": "https://github.com/achingachris/smart-contract-demo",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/state-management-react-demo",
+    "url": "https://github.com/achingachris/state-management-react-demo",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/staticpages-form",
+    "url": "https://github.com/achingachris/staticpages-form",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/strapi-cms-starter",
+    "url": "https://github.com/achingachris/strapi-cms-starter",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/subscription-demo",
+    "url": "https://github.com/achingachris/subscription-demo",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/subscription-template",
+    "url": "https://github.com/achingachris/subscription-template",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/techtember",
+    "url": "https://github.com/achingachris/techtember",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/templates-001",
+    "url": "https://github.com/achingachris/templates-001",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/test-deploy",
+    "url": "https://github.com/achingachris/test-deploy",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/todo",
+    "url": "https://github.com/achingachris/todo",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/todo-django",
+    "url": "https://github.com/achingachris/todo-django",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/tum-innovation-week-26",
+    "url": "https://github.com/achingachris/tum-innovation-week-26",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/ukunda",
+    "url": "https://github.com/achingachris/ukunda",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/urlRedirector-aws",
+    "url": "https://github.com/achingachris/urlRedirector-aws",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/User-registration-and-signin",
+    "url": "https://github.com/achingachris/User-registration-and-signin",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/using-react-router",
+    "url": "https://github.com/achingachris/using-react-router",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/video-preview-gatsby-cloudinary",
+    "url": "https://github.com/achingachris/video-preview-gatsby-cloudinary",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/virtual-events",
+    "url": "https://github.com/achingachris/virtual-events",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/weather-robot",
+    "url": "https://github.com/achingachris/weather-robot",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/webpack",
+    "url": "https://github.com/achingachris/webpack",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/who-is-chris",
+    "url": "https://github.com/achingachris/who-is-chris",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/wild-fire-tracker",
+    "url": "https://github.com/achingachris/wild-fire-tracker",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/wordpress-paytest",
+    "url": "https://github.com/achingachris/wordpress-paytest",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/Yelp-But-for-my-Skills",
+    "url": "https://github.com/achingachris/Yelp-But-for-my-Skills",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "achingachris/yelpme-json-server",
+    "url": "https://github.com/achingachris/yelpme-json-server",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/50122165?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "aio-libs/.thanks.dev",
     "url": "https://github.com/aio-libs/.thanks.dev",
     "stars": 0,
@@ -4527,6 +6298,13 @@
     "stars": 0,
     "avatar": "https://avatars.githubusercontent.com/u/1507452?v=4&s=50",
     "platform": "app"
+  },
+  {
+    "name": "Antidington/RSSHub-personal",
+    "url": "https://github.com/Antidington/RSSHub-personal",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/74341267?s=50&u=d1446798b7b1a17d2221b6ab1ac36567f0097fea&v=4",
+    "platform": "action"
   },
   {
     "name": "banamine/TV-Player-Production-Deployment",
@@ -5537,6 +7315,13 @@
     "platform": "app"
   },
   {
+    "name": "dajiaohuang/homo",
+    "url": "https://github.com/dajiaohuang/homo",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/108231307?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "dajiaohuang/NUS_CS4248",
     "url": "https://github.com/dajiaohuang/NUS_CS4248",
     "stars": 0,
@@ -5565,6 +7350,20 @@
     "platform": "app"
   },
   {
+    "name": "dajiaohuang/NUS_DSA5201",
+    "url": "https://github.com/dajiaohuang/NUS_DSA5201",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/108231307?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "dajiaohuang/NUS_DSA5205",
+    "url": "https://github.com/dajiaohuang/NUS_DSA5205",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/108231307?v=4&s=50",
+    "platform": "app"
+  },
+  {
     "name": "dajiaohuang/NUS_DSA5207",
     "url": "https://github.com/dajiaohuang/NUS_DSA5207",
     "stars": 0,
@@ -5574,6 +7373,13 @@
   {
     "name": "dajiaohuang/NUS_DSA5208",
     "url": "https://github.com/dajiaohuang/NUS_DSA5208",
+    "stars": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/108231307?v=4&s=50",
+    "platform": "app"
+  },
+  {
+    "name": "dajiaohuang/orbcraft",
+    "url": "https://github.com/dajiaohuang/orbcraft",
     "stars": 0,
     "avatar": "https://avatars.githubusercontent.com/u/108231307?v=4&s=50",
     "platform": "app"
@@ -6629,8 +8435,8 @@
     "platform": "app"
   },
   {
-    "name": "leopoldj4/vite",
-    "url": "https://github.com/leopoldj4/vite",
+    "name": "leojofer/vite",
+    "url": "https://github.com/leojofer/vite",
     "stars": 0,
     "avatar": "https://avatars.githubusercontent.com/u/28896876?s=50&u=181958d97a5d1aa05dcc6f0440499af3fab21c64&v=4",
     "platform": "action"
@@ -7392,22 +9198,8 @@
     "platform": "app"
   },
   {
-    "name": "zhcndoc/nuxt-cli",
-    "url": "https://github.com/zhcndoc/nuxt-cli",
-    "stars": 0,
-    "avatar": "https://avatars.githubusercontent.com/u/167881517?s=50&v=4",
-    "platform": "action"
-  },
-  {
     "name": "zhcndoc/nuxt-color-mode",
     "url": "https://github.com/zhcndoc/nuxt-color-mode",
-    "stars": 0,
-    "avatar": "https://avatars.githubusercontent.com/u/167881517?s=50&v=4",
-    "platform": "action"
-  },
-  {
-    "name": "zhcndoc/nuxt-examples",
-    "url": "https://github.com/zhcndoc/nuxt-examples",
     "stars": 0,
     "avatar": "https://avatars.githubusercontent.com/u/167881517?s=50&v=4",
     "platform": "action"
