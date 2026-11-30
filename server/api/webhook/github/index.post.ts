@@ -132,7 +132,8 @@ export default defineEventHandler(async (event) => {
     payload.issue?.author_association
 
   const authorAssociation = rawAuthorAssociation?.toLowerCase() as
-    AuthorAssociation | undefined
+    | AuthorAssociation
+    | undefined
 
   // Both mean the author's first PR/issue on this repository.
   const isFirstTimeContributor =
@@ -385,7 +386,7 @@ export default defineEventHandler(async (event) => {
 
   if (checkRunId) {
     deadline = setTimeout(() => {
-      completeCheckRun(
+      void completeCheckRun(
         'neutral',
         'Analysis timed out',
         'AgentScan did not finish analyzing this contributor in time. Comment `@agentscanapp scan` to try again.',

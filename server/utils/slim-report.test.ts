@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it } from 'vite-plus/test'
 import type { GitHubEvent } from '@unveil/identity/providers/github'
 import type { Report } from '@unveil/identity/report'
 import { slimGitHubEvent, slimReport, withoutEvidence } from './slim-report'

@@ -146,7 +146,9 @@ export async function collectAppRepositories(
     try {
       installed = await octokit.paginate(
         octokit.rest.apps.listReposAccessibleToInstallation,
-        { per_page: REPOSITORY_PAGE_SIZE },
+        {
+          per_page: REPOSITORY_PAGE_SIZE,
+        },
       )
     } catch (err) {
       throw new Error(

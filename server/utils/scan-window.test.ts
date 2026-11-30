@@ -1,4 +1,4 @@
-import { describe, expect, it, vi } from 'vitest'
+import { describe, expect, it, vi } from 'vite-plus/test'
 import { currentScanWindow } from './scan-window'
 
 const at = (iso: string) => vi.setSystemTime(new Date(iso))

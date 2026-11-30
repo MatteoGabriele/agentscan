@@ -11,6 +11,7 @@ import fs from 'fs'
 import path from 'path'
 import { parseIssue } from '@github/issue-parser'
 import { Octokit } from 'octokit'
+import { readString } from '../shared/utils/read-string'
 import { readGithubToken } from './lib/github-token'
 
 interface AutomationEntry {
@@ -97,13 +98,13 @@ export function parseIssueBody(body: string): Partial<AutomationEntry> {
   const parsed = parseIssue(body)
 
   // Extract fields from the parsed form
-  const username = parsed['GitHub Username']?.toString().trim()
-  const idStr = parsed['GitHub User ID']?.toString().trim()
+  const username = readString(parsed['GitHub Username'])?.trim()
+  const idStr = readString(parsed['GitHub User ID'])?.trim()
   const id = idStr ? parseInt(idStr, 10) : undefined
   const reason = sanitizeReason(
-    parsed['Why do you believe this is an automated account?']
-      ?.toString()
-      .trim(),
+    readString(
+      parsed['Why do you believe this is an automated account?'],
+    )?.trim(),
   )
 
   return {

@@ -127,12 +127,14 @@ const max = computed(() => {
   return values.length > 0 ? Math.max(...values) : 0
 })
 
-const dataset = computed<VueUiXyDatasetItem[]>(() => [
-  ...rawDataset.value.map((datasetItem) => ({
-    ...datasetItem,
-    scaleMax: max.value,
-  })),
-])
+const dataset = computed<VueUiXyDatasetItem[]>(() => {
+  return rawDataset.value.map((datasetItem) => {
+    return {
+      ...datasetItem,
+      scaleMax: max.value,
+    }
+  })
+})
 
 const tooltipPosition = useTooltipPosition(chartRef)
 

@@ -141,7 +141,7 @@ export function useNavMenu(root: Readonly<ShallowRef<HTMLElement | null>>) {
         open(key, isKeyboard ? 'keyboard' : 'click')
 
         if (isKeyboard) {
-          focusItem('first')
+          void focusItem('first')
         }
       },
       onKeydown(event: KeyboardEvent) {
@@ -151,7 +151,7 @@ export function useNavMenu(root: Readonly<ShallowRef<HTMLElement | null>>) {
 
         event.preventDefault()
         open(key, 'keyboard')
-        focusItem(event.key === 'ArrowDown' ? 'first' : 'last')
+        void focusItem(event.key === 'ArrowDown' ? 'first' : 'last')
       },
     }
   }

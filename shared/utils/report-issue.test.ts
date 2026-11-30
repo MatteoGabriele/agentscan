@@ -1,6 +1,6 @@
 import type { ActivityEvent } from '@unveil/identity'
 import type { ReportFlag } from '@unveil/identity/report'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it } from 'vite-plus/test'
 import { buildEvidenceLines, buildReportIssueUrl } from './report-issue'
 
 const makeFlag = (
@@ -9,7 +9,7 @@ const makeFlag = (
   > = {},
 ): ReportFlag => ({
   id: 'pr-volume-day',
-  facts: { prs: 10 },
+  facts: { prs: 10, pushAccessPRs: 0 },
   label: 'Test Flag',
   points: 10,
   group: 'pr-volume',

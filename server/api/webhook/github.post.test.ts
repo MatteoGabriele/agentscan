@@ -1,4 +1,11 @@
-import { vi, describe, it, expect, beforeEach, onTestFinished } from 'vitest'
+import {
+  vi,
+  describe,
+  it,
+  expect,
+  beforeEach,
+  onTestFinished,
+} from 'vite-plus/test'
 import {
   describeFlag,
   getClassificationDetails,
@@ -154,6 +161,7 @@ const MOCK_ANALYSIS: Report = {
   },
   window: {
     eventCount: 2,
+    ignoredEventCount: 0,
     spanDays: 2,
     firstEventAt: null,
     lastEventAt: null,

@@ -1,5 +1,6 @@
 import type {
   DevTokenPanelConfig,
+  DevTokenPanelToken,
   DevTokenUsage,
   DevTokenUsageResponse,
 } from '~~/shared/types/dev-token-panel'
@@ -51,8 +52,9 @@ export default defineEventHandler(async (): Promise<DevTokenUsageResponse> => {
   }
 
   // Several env vars may hold the same token; query each distinct one once.
+  const panelTokens = runtimeConfig.devTokenPanelTokens as DevTokenPanelToken[]
   const labelsByToken = new Map<string, string[]>()
-  for (const { env, label } of runtimeConfig.devTokenPanelTokens) {
+  for (const { env, label } of panelTokens) {
     const token = process.env[env]
     if (token) {
       labelsByToken.set(token, [...(labelsByToken.get(token) ?? []), label])

@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it } from 'vite-plus/test'
 import type { ActivityDailyResponse } from '../types/logs-api'
 import { getActivityWeekSnapshot } from './activity-week'
 import {
