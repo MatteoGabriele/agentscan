@@ -19,6 +19,13 @@ const scanTime = computed(() => {
   return scanTimes.value.includes(hour) ? hour : (scanTimes.value.at(-1) ?? '')
 })
 
+const dropdownHour = computed({
+  get: () => scanTime.value,
+  set: (hour: string) => {
+    selectedHour.value = hour
+  },
+})
+
 /** Clicking the selected hour again clears the selection. */
 function toggleSelectedHour(hour: string) {
   selectedHour.value = selectedHour.value === hour ? '' : hour
@@ -45,9 +52,20 @@ const world = shallowRef<WorldPaths | null>(null)
 const rootEl = shallowRef<HTMLElement | null>(null)
 const colors = useColors(rootEl)
 
-onMounted(async () => {
+const worldError = shallowRef(false)
+
+async function loadWorld() {
+  worldError.value = false
+  try {
+    world.value = (await import('~/assets/world-timezone-paths.json')).default
+  } catch {
+    worldError.value = true
+  }
+}
+
+onMounted(() => {
   rootEl.value = document.documentElement
-  world.value = (await import('~/assets/world-timezone-paths.json')).default
+  loadWorld()
 })
 
 const offsets = computed(
@@ -434,6 +452,8 @@ function handleMapKeydown(event: KeyboardEvent) {
   }
 
   event.preventDefault()
+  // A queued pointer update would otherwise overwrite the keyboard choice.
+  cancelAnimationFrame(pointerFrame)
   const current = list.findIndex(
     ({ offset }) => offset === activeZone.value?.offset,
   )
@@ -455,7 +475,19 @@ function handleMapKeydown(event: KeyboardEvent) {
         <p class="text-sm text-ui-muted" aria-live="polite">
           Average PR score per UTC offset. Bars show PR count. The dashed line
           and darker ocean show night. The dot is where the sun is overhead.
-          <template v-if="status === 'pending' || !world">Loading…</template>
+          <template v-if="worldError">
+            The map could not be loaded.
+            <button
+              type="button"
+              class="underline hover:text-ui-text transition-colors"
+              @click="loadWorld"
+            >
+              Try again
+            </button>
+          </template>
+          <template v-else-if="status === 'pending' || !world"
+            >Loading…</template
+          >
           <template v-else-if="status === 'error'"
             >Hourly activity is unavailable.</template
           >
@@ -476,9 +508,8 @@ function handleMapKeydown(event: KeyboardEvent) {
         Hour (UTC)
         <select
           class="rounded border border-ui-border bg-ui-card px-2 py-1 text-ui-text"
+          v-model="dropdownHour"
           :disabled="!scanTimes.length"
-          :value="scanTime"
-          @change="selectedHour = ($event.target as HTMLSelectElement).value"
         >
           <option v-if="!scanTimes.length" value="">No hours available</option>
           <option v-for="hour in scanTimes" :key="hour" :value="hour">
@@ -584,6 +615,7 @@ function handleMapKeydown(event: KeyboardEvent) {
             :height="bar.height"
             :fill="bar.fill"
             @mouseenter="hoveredOffset = bar.offset"
+            @mouseleave="hoveredOffset = null"
           />
           <!-- Drawn after every bar so neighbouring bars can't cover it. -->
           <rect
