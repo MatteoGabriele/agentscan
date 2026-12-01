@@ -36,15 +36,25 @@ export function getTimezoneRegionName(offset: number): string {
   return 'Asia & Oceania'
 }
 
+/**
+ * Formats a UTC offset in hours, with minutes for fractional offsets.
+ * For example, 2 becomes "UTC+2" and 5.5 becomes "UTC+5:30".
+ */
 export function formatUtcOffset(offset: number): string {
   const sign = offset < 0 ? '-' : '+'
+  const hours = Math.trunc(Math.abs(offset))
+  const minutes = Math.round((Math.abs(offset) - hours) * 60)
 
-  return `UTC${sign}${Math.abs(offset)}`
+  if (!minutes) {
+    return `UTC${sign}${hours}`
+  }
+
+  return `UTC${sign}${hours}:${String(minutes).padStart(2, '0')}`
 }
 
 /**
- * Keeps an hour between 0 and 23.
- * For example, 26 becomes 2 and -4 becomes 20.
+ * Keeps an hour between 0 and 24.
+ * For example, 26 becomes 2, -4 becomes 20 and 29.5 becomes 5.5.
  */
 function wrapHourToDay(hour: number): number {
   const remainder = hour % HOURS_PER_DAY
@@ -56,11 +66,17 @@ function wrapHourToDay(hour: number): number {
   return remainder
 }
 
-function formatLocalHour(utcHourStart: string, offset: number): string {
+/**
+ * Gives the local clock time at a UTC offset for the start of a UTC hour.
+ * For example, 12:00 UTC at UTC+5:30 is "17:30".
+ */
+export function formatLocalHour(utcHourStart: string, offset: number): string {
   const utcHour = new Date(utcHourStart).getUTCHours()
   const localHour = wrapHourToDay(utcHour + offset)
+  const hours = Math.floor(localHour)
+  const minutes = Math.round((localHour - hours) * 60)
 
-  return `${String(localHour).padStart(2, '0')}:00`
+  return `${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')}`
 }
 
 /**

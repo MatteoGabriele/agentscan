@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vite-plus/test'
 import {
+  formatLocalHour,
   formatTopTimezoneNote,
   formatUtcOffset,
   getTimezoneRegionName,
@@ -38,8 +39,23 @@ describe('formatUtcOffset', () => {
     [2, 'UTC+2'],
     [-6, 'UTC-6'],
     [0, 'UTC+0'],
-  ])('formats %i as %s', (offset, expected) => {
+    [5.5, 'UTC+5:30'],
+    [5.75, 'UTC+5:45'],
+    [-9.5, 'UTC-9:30'],
+  ])('formats %d as %s', (offset, expected) => {
     expect(formatUtcOffset(offset)).toBe(expected)
+  })
+})
+
+describe('formatLocalHour', () => {
+  it.each([
+    [2, '14:00'],
+    [-8, '04:00'],
+    [5.5, '17:30'],
+    [12.75, '00:45'],
+    [-9.5, '02:30'],
+  ])('gives the local time at UTC%d for 12:00 UTC', (offset, expected) => {
+    expect(formatLocalHour('2026-11-29T12:00:00.000Z', offset)).toBe(expected)
   })
 })
 
