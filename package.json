@@ -51,7 +51,7 @@
   "devDependencies": {
     "@github/issue-parser": "^2.0.0",
     "@iconify-json/lucide": "^1.2.155",
-    "@octokit/types": "^16.0.0",
+    "@octokit/types": "^18.0.0",
     "@types/node": "^26.6.6",
     "@unocss/nuxt": "^66.12.0",
     "tsx": "^4.22.4",
