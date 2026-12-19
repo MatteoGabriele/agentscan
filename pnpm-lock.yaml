@@ -190,6 +190,9 @@ importers:
       '@octokit/webhooks':
         specifier: ^14.2.0
         version: 14.2.0
+      '@supabase/postgrest-js':
+        specifier: ^2.120.1
+        version: 2.120.1
       '@takumi-rs/core':
         specifier: ^2.19.0
         version: 2.19.0(csstype@3.2.3)
@@ -223,6 +226,9 @@ importers:
       '@vueuse/core':
         specifier: ^14.4.0
         version: 14.4.0(vue@3.5.44(typescript@6.0.3))
+      datapad:
+        specifier: 0.0.1
+        version: 0.0.1
       dayjs:
         specifier: ^1.11.19
         version: 1.11.19
@@ -1918,6 +1924,10 @@ packages:
   '@speed-highlight/core@1.2.15':
     resolution: {integrity: sha512-BMq1K3DsElxDWawkX6eLg9+CKJrTVGCBAWVuHXVUV2u0s2711qiChLSId6ikYPfxhdYocLNt3wWwSvDiTvFabw==}
 
+  '@supabase/postgrest-js@2.120.1':
+    resolution: {integrity: sha512-gNnww2GGW1afU7EYnsKjtXaVJCQmQ6Rx759JtuBxRcvEpCU4YLGWzk4TBIVI69VxmHkPrJXlPmTzdc/iYwb/fQ==}
+    engines: {node: '>=22.0.0'}
+
   '@takumi-rs/core-darwin-arm64@2.19.0':
     resolution: {integrity: sha512-W/SI7Zrxo70dIaKNo+/kOLVr97S3ezkqsi7OM0RWz2CtP+cFgdBTPHXNsrB561gJFPHsuWN/LZ0u8oZxeAYtGw==}
     engines: {node: '>=18'}
@@ -3213,6 +3223,9 @@ packages:
 
   csstype@3.2.4:
     resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
+
+  datapad@0.0.1:
+    resolution: {integrity: sha512-Q6LYd+mMKeAQtGNz9HqTq2RqOXSsZwWy3plJ/zFlNWF0k4VJRWmXNvCyQi5WARk0lDg5NU8SblreXrPrUF1G8g==}
 
   dayjs@1.11.19:
     resolution: {integrity: sha512-t5EcLVS6QPBNqM2z8fakk/NKel+Xzshgt8FFKAn+qwlD1pzZWxh0nVCrvFK7ZDb6XucZeF9z8C7CBWTRIVApAw==}
@@ -4964,6 +4977,9 @@ packages:
 
   tr46@0.0.3:
     resolution: {integrity: sha512-N3WMsuqV66lT30CrXNbEjx4GEwlow3v6rr4mCcv6prnfwhS01rkgyFdjPNBYd9br7LpXV1+Emh01fHnq2Gdgrw==}
+
+  tslib@2.8.1:
+    resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
 
   tsrs@7.1.0-beta.tsrs4:
     resolution: {integrity: sha512-tPeUolNTUDJFk1Fc660PyFGUK/epGbuQVoo+2GnCIWkNDWp8i1DMI5n2X8pxxevi/3zbO8UvIKjWgE4T7OOCeA==}
@@ -7402,6 +7418,10 @@ snapshots:
 
   '@speed-highlight/core@1.2.15': {}
 
+  '@supabase/postgrest-js@2.120.1':
+    dependencies:
+      tslib: 2.8.1
+
   '@takumi-rs/core-darwin-arm64@2.19.0':
     optional: true
 
@@ -9015,6 +9035,8 @@ snapshots:
   csstype@3.2.3: {}
 
   csstype@3.2.4: {}
+
+  datapad@0.0.1: {}
 
   dayjs@1.11.19: {}
 
@@ -11257,6 +11279,8 @@ snapshots:
   totalist@3.0.1: {}
 
   tr46@0.0.3: {}
+
+  tslib@2.8.1: {}
 
   tsrs@7.1.0-beta.tsrs4:
     optionalDependencies:

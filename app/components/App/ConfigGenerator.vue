@@ -331,6 +331,12 @@ const defaultHoneypotFirstTimeGreeting = computed(
 )
 
 const { copy, copied } = useClipboard({ source: output })
+const trackEvent = useTrackEvent()
+
+function copyConfig() {
+  copy()
+  trackEvent('feature_use', { feature: 'config_copy' })
+}
 </script>
 
 <template>
@@ -774,7 +780,7 @@ const { copy, copied } = useClipboard({ source: output })
           type="button"
           class="flex shrink-0 items-center gap-1.5 px-3 py-1.5 rounded text-xs font-medium border border-ui-border/60 hover:bg-ui-muted/20 transition-colors disabled:opacity-50 disabled:pointer-events-none"
           :disabled="!output"
-          @click="copy()"
+          @click="copyConfig"
         >
           <span
             :class="copied ? 'i-lucide:check' : 'i-lucide:copy'"

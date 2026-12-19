@@ -11,6 +11,16 @@ const props = defineProps<{
 }>()
 
 const activeTab = defineModel<T>({ required: true })
+const trackEvent = useTrackEvent()
+
+function setActiveTab(value: T) {
+  if (value === activeTab.value) {
+    return
+  }
+
+  activeTab.value = value
+  trackEvent('toggle_change', { toggle: 'Account result', value })
+}
 
 function selectTab(index: number) {
   const count = props.tabs.length
@@ -19,7 +29,7 @@ function selectTab(index: number) {
     return
   }
 
-  activeTab.value = tab.value
+  setActiveTab(tab.value)
   document.getElementById(`${props.idBase}-tab-${tab.value}`)?.focus()
 }
 
@@ -62,7 +72,7 @@ function onKeydown(event: KeyboardEvent, index: number) {
           ? 'text-ui-text'
           : 'text-ui-muted hover:text-ui-text hover:bg-ui-border/15'
       "
-      @click="activeTab = tab.value"
+      @click="setActiveTab(tab.value)"
       @keydown="onKeydown($event, index)"
     >
       <span

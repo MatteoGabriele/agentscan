@@ -3,6 +3,7 @@ defineProps<{
   onlyLogo?: boolean
 }>()
 
+const trackEvent = useTrackEvent()
 const route = useRoute()
 const isBookmarksPage = computed<boolean>(() => route.path === '/bookmarks')
 </script>
@@ -33,6 +34,7 @@ const isBookmarksPage = computed<boolean>(() => route.path === '/bookmarks')
           :class="
             isBookmarksPage ? 'bg-ui-muted/10 text-ui-text' : 'text-ui-muted'
           "
+          @click="trackEvent('menu_click', { item: '/bookmarks' })"
         >
           <span class="i-lucide:bookmark" aria-hidden="true"></span>
         </NuxtLink>

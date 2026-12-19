@@ -20,6 +20,7 @@ const query = defineModel<string>({ default: '' })
 const id = useId()
 const hintId = `${id}-hint`
 const inputRef = useTemplateRef('inputRef')
+const trackEvent = useTrackEvent()
 
 const target = computed<SearchTarget | null>(() =>
   parseSearchTarget(query.value),
@@ -57,6 +58,10 @@ async function handleSubmit() {
   if (!target.value) {
     inputRef.value?.focus()
     return
+  }
+
+  if (isNewTarget.value) {
+    trackEvent('search', { kind: target.value.kind })
   }
 
   await navigateTo(routeFor(target.value))

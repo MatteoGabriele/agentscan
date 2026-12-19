@@ -8,6 +8,16 @@ const props = defineProps<{
 const { isBookmarked, toggleBookmark } = useBookmarkedAccounts()
 
 const bookmarked = computed(() => isBookmarked(props.user.login))
+
+const trackEvent = useTrackEvent()
+
+function handleClick() {
+  if (!bookmarked.value) {
+    trackEvent('feature_use', { feature: 'bookmark' })
+  }
+
+  toggleBookmark(props.user)
+}
 </script>
 
 <template>
@@ -25,7 +35,7 @@ const bookmarked = computed(() => isBookmarked(props.user.login))
         ? `Remove ${user.login} from bookmarks`
         : `Bookmark ${user.login}`
     "
-    @click="toggleBookmark(user)"
+    @click="handleClick"
   >
     <span
       :class="bookmarked ? 'i-lucide:bookmark-check' : 'i-lucide:bookmark'"

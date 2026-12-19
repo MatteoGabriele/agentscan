@@ -13,6 +13,7 @@ const counter = computed<number>(() => {
   <section>
     <CommonDisclosureRow
       v-model:open="isDisclosureOpen"
+      track-as="external_report"
       :summary-class="[
         'flex-1 items-center gap-3 bg-ui-mixed/10 text-ui-mixed-text rounded-lg border-ui-mixed/40 border px-3 py-2 transition-colors',
         isDisclosureOpen

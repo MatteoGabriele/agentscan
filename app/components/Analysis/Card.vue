@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { AsyncDataRequestStatus } from '#app'
+import { whenever } from '@vueuse/core'
 import type { ClassificationLabel } from '@unveil/identity'
 import type { Report } from '@unveil/identity/report'
 import { fromGitHub, type GitHubUser } from '@unveil/identity/providers/github'
@@ -66,6 +67,20 @@ const hasCommunityFlag = computed<boolean>(() => !!verifiedAutomation.value)
 const classification = computed<ClassificationLabel | undefined>(() => {
   return isPending.value ? undefined : props.analysis?.report.classification
 })
+
+const trackEvent = useTrackEvent()
+
+// Counts results per classification, without the account they belong to.
+whenever(
+  classification,
+  (value) => {
+    trackEvent('account_analysis', {
+      classification: value,
+      communityReported: hasCommunityFlag.value,
+    })
+  },
+  { immediate: true, once: true },
+)
 
 const repoEvents = computed<RepoEvent[]>(() => {
   if (!classification.value) {
@@ -312,6 +327,7 @@ useSeoAnalysis(identifyAnalysis, {
               target="_blank"
               external
               class="underline inline text-xs"
+              @click="trackEvent('feature_use', { feature: 'report_account' })"
             >
               Add report<span class="sr-only"> (opens in a new tab)</span>
             </NuxtLink>

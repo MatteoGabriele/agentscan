@@ -15,6 +15,17 @@ const selectedToggleCaption = computed<string | undefined>(() => {
   return props.options.find((option) => option.value === selected.value)
     ?.caption
 })
+
+const trackEvent = useTrackEvent()
+
+function select(value: ToggleValue) {
+  if (value === selected.value) {
+    return
+  }
+
+  selected.value = value
+  trackEvent('toggle_change', { toggle: props.label, value })
+}
 </script>
 
 <template>
@@ -34,7 +45,7 @@ const selectedToggleCaption = computed<string | undefined>(() => {
           ? 'bg-ui-border/30 text-ui-text'
           : 'text-ui-muted hover:bg-ui-border/15 hover:text-ui-text'
       "
-      @click="selected = option.value"
+      @click="select(option.value)"
     >
       {{ option.label }}
     </button>

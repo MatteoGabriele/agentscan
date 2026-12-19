@@ -2,7 +2,7 @@
 
 <template>
   <h1 class="text-2xl font-semibold">Privacy Policy</h1>
-  <p class="mt-2 text-sm text-gray-500">Last updated: November 2026</p>
+  <p class="mt-2 text-sm text-gray-500">Last updated: December 2026</p>
 
   <p class="mt-6 text-sm leading-relaxed">
     Welcome to AgentScan. We are committed to protecting your privacy. This
@@ -13,8 +13,32 @@
   <section class="mt-10">
     <h2 class="text-base font-semibold">What we collect</h2>
     <p class="mt-2 text-sm leading-relaxed">
-      AgentScan does not collect analytics or usage data. We do not use tracking
-      cookies or fingerprinting techniques.
+      AgentScan collects anonymous usage data to understand which features are
+      used. We do not use tracking cookies, visitor IDs, or fingerprinting
+      techniques, and we cannot tell who you are.
+    </p>
+    <p class="mt-3 text-sm leading-relaxed">For each event, we save:</p>
+    <ul class="mt-2 space-y-1 text-sm leading-relaxed list-disc list-inside">
+      <li>
+        What happened, such as a page view, a search, opening a section of a
+        result, or a click on a menu item, an install link, or a setting
+      </li>
+      <li>
+        The type of page, such as "account page", but never which account or
+        repository you looked up
+      </li>
+      <li>
+        The classification of an analysis result, without the account it belongs
+        to
+      </li>
+      <li>
+        Your device type (mobile, tablet, or desktop), browser timezone, and the
+        time
+      </li>
+    </ul>
+    <p class="mt-3 text-sm leading-relaxed">
+      Nothing is collected when your browser sends a Global Privacy Control or
+      Do Not Track signal.
     </p>
   </section>
 
@@ -46,6 +70,10 @@
       </li>
       <li>
         <strong>Netlify</strong> — for hosting and serving the application
+      </li>
+      <li>
+        <strong>Supabase</strong> — for storing anonymous usage data. Our server
+        sends it, so Supabase never receives your IP address
       </li>
     </ul>
     <p class="mt-3 text-sm leading-relaxed">

@@ -30,6 +30,8 @@ export default defineNuxtConfig({
         'dayjs',
         '@unveil/identity',
         '@vueuse/core',
+        'datapad',
+        'datapad/debug',
         'vue-data-ui/vue-ui-xy',
         'vue-data-ui/vue-ui-heatmap',
         'vue-data-ui/vue-ui-icon',
@@ -75,6 +77,10 @@ export default defineNuxtConfig({
     githubAppPrivateKey: '',
     githubWebhookSecret: '',
     discordPublicKey: '',
+    // Where analytics events are saved (NUXT_SUPABASE_URL and
+    // NUXT_SUPABASE_SECRET_KEY). Server only.
+    supabaseUrl: '',
+    supabaseSecretKey: '',
     // Env vars the dev token panel reports on. Server only, so the names
     // never reach the client payload.
     devTokenPanelTokens: [

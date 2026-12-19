@@ -14,6 +14,7 @@ const isExpandable = computed<boolean>(() => props.flag.data.length > 0)
   <li class="not-last:border-b border-ui-border-subtle/15">
     <CommonDisclosureRow
       :expandable="isExpandable"
+      track-as="activity_signal"
       summary-class="w-full items-start gap-3 py-4"
       panel-class="pl-4 mb-5 border-l border-ui-border-subtle/20 space-y-3"
     >

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { HTMLAttributes } from 'vue'
+import type { AnalyticsPanel } from '~~/shared/utils/analytics-events'
 
 const {
   expandable = true,
@@ -7,6 +8,7 @@ const {
   summaryClass = '',
   chevronClass = 'mt-0.5 text-sm text-ui-muted',
   panelClass = '',
+  trackAs = undefined,
 } = defineProps<{
   // When false, the row is plain text: no button, no chevron, no panel.
   expandable?: boolean
@@ -15,6 +17,8 @@ const {
   summaryClass?: HTMLAttributes['class']
   chevronClass?: HTMLAttributes['class']
   panelClass?: HTMLAttributes['class']
+  // Saved as an analytics event each time the panel is opened.
+  trackAs?: AnalyticsPanel
 }>()
 
 defineSlots<{
@@ -25,6 +29,18 @@ defineSlots<{
 
 const isOpen = defineModel<boolean>('open', { default: false })
 const panelId = useId()
+const trackEvent = useTrackEvent()
+
+function toggle() {
+  // Read first: with v-model, isOpen only changes after the parent updates.
+  const willOpen = !isOpen.value
+
+  isOpen.value = willOpen
+
+  if (willOpen && trackAs) {
+    trackEvent('panel_open', { panel: trackAs })
+  }
+}
 
 const chevronIcon = computed<string[]>(() => {
   if (chevronSide === 'start') {
@@ -50,7 +66,7 @@ const chevronIcon = computed<string[]>(() => {
       :class="summaryClass"
       :aria-expanded="isOpen"
       :aria-controls="isOpen ? panelId : undefined"
-      @click="isOpen = !isOpen"
+      @click="toggle"
     >
       <span
         v-if="chevronSide === 'start'"

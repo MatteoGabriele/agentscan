@@ -16,6 +16,7 @@ const PANEL_OFFSET = 8
 const MIN_PANEL_HEIGHT = 160
 const ALIGN_OFFSET = -5
 
+const trackEvent = useTrackEvent()
 const route = useRoute()
 const root = useTemplateRef<HTMLElement>('root')
 const menu = useNavMenu(root)
@@ -178,6 +179,7 @@ useEventListener('resize', placePanel, { passive: true })
                       "
                       @pointerenter="previewTo = item.to"
                       @focus="previewTo = item.to"
+                      @click="trackEvent('menu_click', { item: item.to })"
                     >
                       <span
                         class="shrink-0"

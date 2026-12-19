@@ -43,6 +43,7 @@ function avatarUrl(owner: string): string {
   >
     <CommonDisclosureRow
       v-model:open="isOpen"
+      track-as="repository_activity"
       summary-class="flex-1 min-w-0 items-center gap-3 px-4 py-3"
       chevron-class="text-ui-muted"
     >

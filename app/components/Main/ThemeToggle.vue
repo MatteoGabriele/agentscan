@@ -3,6 +3,7 @@ import { useMounted } from '@vueuse/core'
 
 const colorMode = useColorMode()
 const isMounted = useMounted()
+const trackEvent = useTrackEvent()
 
 const nextTheme = computed(() =>
   colorMode.value === 'light' ? 'dark' : 'light',
@@ -14,6 +15,7 @@ const label = computed(() =>
 
 function toggleTheme() {
   colorMode.preference = nextTheme.value
+  trackEvent('feature_use', { feature: 'theme' })
 }
 </script>
 
