@@ -1,6 +1,6 @@
 import { PostgrestClient } from '@supabase/postgrest-js'
 import * as v from 'valibot'
-import { AnalyticsEventSchema } from '~~/shared/utils/analytics-events'
+import { AnalyticsEventSchema } from '~~/shared/utils/usage-events'
 
 const SAVE_TIMEOUT = 4_000
 
@@ -16,12 +16,24 @@ export default defineEventHandler(async (event) => {
   const { supabaseUrl, supabaseSecretKey } = useRuntimeConfig(event)
 
   // Analytics are optional, so a deploy without the env vars saves nothing.
-  if (!supabaseUrl || !supabaseSecretKey) {
+  if (!import.meta.dev && (!supabaseUrl || !supabaseSecretKey)) {
     return null
   }
 
   try {
     const analyticsEvent = v.parse(AnalyticsEventSchema, await readBody(event))
+
+    // Never saved in development, even when the env vars are set.
+    if (import.meta.dev) {
+      console.log(
+        '[usage]',
+        analyticsEvent.name,
+        analyticsEvent.path,
+        analyticsEvent.data,
+      )
+      return null
+    }
+
     const client = new PostgrestClient(`${supabaseUrl}/rest/v1`, {
       headers: { apikey: supabaseSecretKey },
     })

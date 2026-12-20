@@ -1,11 +1,16 @@
 import { datapad, type Datapad } from 'datapad'
 import { debug } from 'datapad/debug'
 
+type EventHandler = Parameters<typeof datapad>[0]
+
 const SAVE_TIMEOUT = 5_000
 
 /**
  * Anonymous usage analytics, saved by our own server. In development, events
- * are only logged in the console.
+ * are only logged, in the browser console and in the terminal.
+ *
+ * Ad blockers stop files with "analytics" in their name, which breaks the dev
+ * server, so this feature's files are called "usage" instead.
  *
  * Tracking is optional: every failure in here is ignored on purpose, so it can
  * never affect the site.
@@ -20,17 +25,16 @@ export default defineNuxtPlugin(() => {
     return route ? formatRoutePattern(route.path) : 'unknown'
   }
 
-  const saveEvent: Parameters<typeof datapad>[0] = import.meta.dev
-    ? debug()
-    : async (event) => {
-        await $fetch('/api/events', {
-          method: 'POST',
-          body: event,
-          // Lets the request finish when the click that caused it leaves the site.
-          keepalive: true,
-          timeout: SAVE_TIMEOUT,
-        })
-      }
+  const sendEvent: EventHandler = async (event) => {
+    await $fetch('/api/events', {
+      method: 'POST',
+      body: event,
+      // Lets the request finish when the click that caused it leaves the site.
+      keepalive: true,
+      timeout: SAVE_TIMEOUT,
+    })
+  }
+  const saveEvent = import.meta.dev ? debug(sendEvent) : sendEvent
 
   function startAnalytics(): Datapad | undefined {
     try {

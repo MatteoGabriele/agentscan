@@ -6,7 +6,7 @@ minimumReleaseAgeExclude:
   - '@unveil/identity'
   - 'vue-data-ui'
   - '@unveil/vk'
-  - datapad@0.0.1
+  - datapad@0.0.1 || 0.0.2
 permissions:
   nuxt-og-image:
     skills: false

@@ -227,8 +227,8 @@ importers:
         specifier: ^14.4.0
         version: 14.4.0(vue@3.5.44(typescript@6.0.3))
       datapad:
-        specifier: 0.0.1
-        version: 0.0.1
+        specifier: 0.0.2
+        version: 0.0.2
       dayjs:
         specifier: ^1.11.19
         version: 1.11.19
@@ -3224,8 +3224,8 @@ packages:
   csstype@3.2.4:
     resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
 
-  datapad@0.0.1:
-    resolution: {integrity: sha512-Q6LYd+mMKeAQtGNz9HqTq2RqOXSsZwWy3plJ/zFlNWF0k4VJRWmXNvCyQi5WARk0lDg5NU8SblreXrPrUF1G8g==}
+  datapad@0.0.2:
+    resolution: {integrity: sha512-0+FfaTLLm7SIsOQ32Om+PY2R6FnHkKZqSZPRyud8ixY9edMSSzBLKhyNYcPUZ25NPElZLC/nn7bacp6f3cfLSw==}
 
   dayjs@1.11.19:
     resolution: {integrity: sha512-t5EcLVS6QPBNqM2z8fakk/NKel+Xzshgt8FFKAn+qwlD1pzZWxh0nVCrvFK7ZDb6XucZeF9z8C7CBWTRIVApAw==}
@@ -9036,7 +9036,7 @@ snapshots:
 
   csstype@3.2.4: {}
 
-  datapad@0.0.1: {}
+  datapad@0.0.2: {}
 
   dayjs@1.11.19: {}
 

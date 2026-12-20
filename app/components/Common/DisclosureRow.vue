@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { HTMLAttributes } from 'vue'
-import type { AnalyticsPanel } from '~~/shared/utils/analytics-events'
+import type { AnalyticsPanel } from '~~/shared/utils/usage-events'
 
 const {
   expandable = true,

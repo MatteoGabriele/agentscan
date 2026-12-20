@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vite-plus/test'
-import { formatRoutePattern, getInstallTarget } from './analytics'
+import { formatRoutePattern, getInstallTarget } from './usage'
 
 describe('getInstallTarget', () => {
   it.each([

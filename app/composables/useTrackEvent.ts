@@ -1,4 +1,4 @@
-import type { TrackEvent } from '~~/shared/utils/analytics-events'
+import type { TrackEvent } from '~~/shared/utils/usage-events'
 
 /**
  * Saves a custom analytics event. Does nothing on the server, and never throws:

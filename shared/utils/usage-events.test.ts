@@ -1,6 +1,6 @@
 import * as v from 'valibot'
 import { describe, expect, it } from 'vite-plus/test'
-import { AnalyticsEventSchema } from './analytics-events'
+import { AnalyticsEventSchema } from './usage-events'
 
 const context = { path: '/app', device: 'desktop', timezone: 'Europe/Rome' }
 
