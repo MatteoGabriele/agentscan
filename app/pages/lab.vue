@@ -1,5 +1,3 @@
-<script setup lang="ts"></script>
-
 <template>
   <section class="flex flex-col gap-6 h-full">
     <div class="h-full flex flex-col items-center justify-center w-full">
@@ -26,6 +24,7 @@
     <div
       class="flex flex-col gap-20 items-center justify-center max-w-4xl mx-auto py-12 w-full"
     >
+      <LazyChartHourlyTimezoneScores class="w-full" hydrate-on-visible />
       <div class="w-full">
         <LazyChartHourlyEventsWaffle hydrate-on-visible />
       </div>

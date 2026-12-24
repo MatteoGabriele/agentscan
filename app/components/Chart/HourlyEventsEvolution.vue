@@ -22,7 +22,20 @@ dayjs.extend(utc)
 
 import('vue-data-ui/style.css')
 
-const { unit = 'percentage' } = defineProps<{ unit?: ActivityUnit }>()
+const {
+  unit = 'percentage',
+  useUtc = false,
+  selectedHour,
+} = defineProps<{
+  unit?: ActivityUnit
+  useUtc?: boolean
+  /** Scan hour to keep highlighted after a click. No highlight when unset. */
+  selectedHour?: string
+}>()
+const emit = defineEmits<{
+  selectHour: [scanTime: string]
+  hoverHour: [scanTime: string | null]
+}>()
 
 const { data: hourlyWindow, status } = useActivityHourlyWindow()
 
@@ -160,8 +173,9 @@ const config = computed<VueUiXyConfig>(() => ({
   events: {
     datapointEnter: ({ seriesIndex }) => {
       hoveredIndex.value = seriesIndex
+      emit('hoverHour', scanTimes.value?.[seriesIndex] ?? null)
     },
-    datapointLeave: () => (hoveredIndex.value = null),
+    datapointLeave: clearHoveredHour,
   },
   useCssAnimation: false,
   transitions: {
@@ -222,7 +236,7 @@ const config = computed<VueUiXyConfig>(() => ({
           values: scanTimes.value,
           datetimeFormatter: {
             enable: true,
-            useUTC: false,
+            useUTC: useUtc,
             locale: 'en',
             options: {
               year: axisTimeFormat,
@@ -256,7 +270,8 @@ function formatScanTime(index: number) {
     return ''
   }
 
-  return dayjs(scanTime).format('ddd, MMM D • HH:mm')
+  const time = useUtc ? dayjs.utc(scanTime) : dayjs(scanTime)
+  return time.format(useUtc ? 'ddd, MMM D • HH:mm [UTC]' : 'ddd, MMM D • HH:mm')
 }
 
 const isChartHovered = shallowRef(false)
@@ -265,7 +280,12 @@ const isChartHovered = shallowRef(false)
  * Boilerplate for tooltip content switching
  */
 
-function handleDatapointClick(_payload: VueUiXyEmitSelectX) {
+function handleDatapointClick({ index }: VueUiXyEmitSelectX) {
+  const scanTime = scanTimes.value?.[index]
+  if (scanTime) {
+    emit('selectHour', scanTime)
+  }
+
   if (isMobile.value) {
     return // We don't drill down repo details on mobile
   }
@@ -284,8 +304,14 @@ function toggleTooltipView() {
   showTooltipRepoBreakdown.value = !showTooltipRepoBreakdown.value
 }
 
+function clearHoveredHour() {
+  hoveredIndex.value = null
+  emit('hoverHour', null)
+}
+
 function handleChartMouseleave() {
   isChartHovered.value = false
+  clearHoveredHour()
   resetTooltip()
 }
 </script>
@@ -329,6 +355,29 @@ function handleChartMouseleave() {
                 :stroke-width="isMobile ? 1.5 : 2"
                 :hovered-index="hoveredIndex"
               />
+
+              <!-- SELECTED HOUR: same look as the hover highlighter, but it stays -->
+              <template
+                v-for="(plot, i) in svg?.data?.[0]?.plots"
+                :key="`selected_${i}`"
+              >
+                <line
+                  v-if="
+                    !isLoading &&
+                    selectedHour &&
+                    scanTimes?.[i + svg.slicer.start] === selectedHour
+                  "
+                  :x1="plot.x"
+                  :x2="plot.x"
+                  :y1="svg.drawingArea.top"
+                  :y2="svg.drawingArea.bottom"
+                  :stroke="colors.text"
+                  stroke-width="1"
+                  stroke-dasharray="2"
+                  stroke-linecap="round"
+                  pointer-events="none"
+                />
+              </template>
 
               <!-- EMPTY HOURS -->
               <template
@@ -415,6 +464,10 @@ function handleChartMouseleave() {
                     :text="EMPTY_HOUR_NOTE"
                   />
                 </div>
+                <slot
+                  name="tooltip-footer"
+                  :scan-time="scanTimes?.[timeLabel.absoluteIndex]"
+                />
               </div>
             </template>
 
@@ -433,7 +486,7 @@ function handleChartMouseleave() {
                 :font-size="fontSize"
                 :fill
                 text-anchor="start"
-                :opacity="isChartHovered || isMobile ? 1 : 0"
+                :opacity="isChartHovered || isMobile || selectedHour ? 1 : 0"
                 class="time-label"
               >
                 {{ content }}

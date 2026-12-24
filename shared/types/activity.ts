@@ -11,6 +11,8 @@ export type ActivityCategory = Exclude<ClassificationLabel, 'insufficient-data'>
 export type ActivityItem = {
   created_at: string
   score: number
+  /** Estimated UTC offset in hours. */
+  timezone?: number | null
   pr_key: string
   pr_status: PrStatus
   user_created_at: string

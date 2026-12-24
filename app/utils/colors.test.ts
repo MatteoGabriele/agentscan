@@ -1,10 +1,12 @@
 import { describe, expect, it } from 'vite-plus/test'
 import {
   clamp,
+  getContrastRatio,
   hexToRgb,
   rgbToHex,
   interpolate,
   interpolateHexColors,
+  mixHexOklab,
 } from './colors'
 
 describe('clamp', () => {
@@ -82,5 +84,37 @@ describe('interpolateHexColors', () => {
     expect(
       interpolateHexColors({ colors: ['#FF0000', '#0000FF'], ratio: 0.5 }),
     ).toStrictEqual('#800080')
+  })
+})
+
+describe('mixHexOklab', () => {
+  it('returns the endpoints at 0 and 1', () => {
+    expect(mixHexOklab('#f0443a', '#22c55e', 0)).toStrictEqual('#f0443a')
+    expect(mixHexOklab('#f0443a', '#22c55e', 1)).toStrictEqual('#22c55e')
+  })
+
+  it('mixes in OKLab rather than sRGB', () => {
+    // OKLab midpoint of black and white is L = 0.5, which is #636363 in sRGB.
+    expect(mixHexOklab('#000000', '#ffffff', 0.5)).toStrictEqual('#636363')
+  })
+
+  it('clamps the amount', () => {
+    expect(mixHexOklab('#000000', '#ffffff', 2)).toStrictEqual('#ffffff')
+  })
+})
+
+describe('getContrastRatio', () => {
+  const black = { r: 0, g: 0, b: 0 }
+  const white = { r: 255, g: 255, b: 255 }
+
+  it('ranges from 1 for identical colors to 21 for black on white', () => {
+    expect(getContrastRatio(white, white)).toBe(1)
+    expect(getContrastRatio(black, white)).toBeCloseTo(21)
+  })
+
+  it('does not depend on argument order', () => {
+    const grey = hexToRgb('#767676')
+    expect(getContrastRatio(grey, white)).toBeCloseTo(4.54, 2)
+    expect(getContrastRatio(white, grey)).toBeCloseTo(4.54, 2)
   })
 })
